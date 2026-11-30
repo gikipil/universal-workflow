@@ -1,6 +1,9 @@
 // SPDX-License-Identifier: AGPL-3.0-only
 // Universal Workflow English UI dictionary, gikipil 2026. Russian source keys.
 export default {
+  "Сила референса": "Reference strength",
+  "Разрешение анализа референса, px": "Reference analysis resolution, px",
+  "Проверь настройки референса Krea.": "Check the Krea reference settings.",
   "Размер из первого кадра": "Size from first frame",
   "Округлено до кратности 32": "Rounded to a multiple of 32",
   "Чтение размера первого кадра…": "Reading first-frame size…",

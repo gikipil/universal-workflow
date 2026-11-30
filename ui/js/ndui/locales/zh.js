@@ -3,6 +3,9 @@
 // 61 shared labels adapted from ND UI Builder Chinese translations:
 // Copyright (c) 2026 Ivan Ovchinnikov (Neural Dreamer).
 export default {
+  "Сила референса": "参考图强度",
+  "Разрешение анализа референса, px": "参考图分析分辨率，像素",
+  "Проверь настройки референса Krea.": "请检查 Krea 参考图设置。",
   "Размер из первого кадра": "使用首帧尺寸",
   "Округлено до кратности 32": "已取整至 32 的倍数",
   "Чтение размера первого кадра…": "正在读取首帧尺寸…",

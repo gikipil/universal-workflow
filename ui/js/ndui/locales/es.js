@@ -1,6 +1,9 @@
 // SPDX-License-Identifier: AGPL-3.0-only
 // Universal Workflow interface translation, gikipil 2026.
 export default {
+  "Сила референса": "Intensidad de la referencia",
+  "Разрешение анализа референса, px": "Resolución de análisis de la referencia, px",
+  "Проверь настройки референса Krea.": "Revisa los ajustes de referencia de Krea.",
   "Размер из первого кадра": "Tamaño del primer fotograma",
   "Округлено до кратности 32": "Redondeado a un múltiplo de 32",
   "Чтение размера первого кадра…": "Leyendo el tamaño del primer fotograma…",
