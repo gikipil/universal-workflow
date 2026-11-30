@@ -9,7 +9,8 @@ import {mountTaskOrder} from './factory_task_order.js';
 import {openFactorySettings,SETTINGS_SLOTS} from './factory_settings.js';
 export const factorytaskbar_v0215={
  type:'factorytaskbar_v0215',label:'Вкладки задач',icon:'layers',group:'Layout',live:true,
- slots:SETTINGS_SLOTS,size:{w:1152,h:64,minW:400,minH:64},props:[],fill:true,
+ // Settings validate their own bindings. Navigation must stay available when a model node is missing.
+ slots:SETTINGS_SLOTS.map(slot=>({...slot,required:false})),size:{w:1152,h:64,minW:400,minH:64},props:[],fill:true,
  mount(ctx){
   const row=el('div'),line=el('div'),tab=el('button'),settings=el('button');
   Object.assign(row.style,{position:'relative',display:'flex',alignItems:'flex-end',justifyContent:'space-between',gap:'16px',width:'100%',height:'100%',padding:'6px 0 0 6px',boxSizing:'border-box',isolation:'isolate'});
