@@ -1,5 +1,5 @@
 {
-  "version": "2.0.5",
+  "version": "2.1.0",
   "path_base": "ComfyUI/",
   "groups": [
     {
@@ -670,7 +670,8 @@
           "folder": "models/diffusion_models/MiniMax/",
           "note": "",
           "slots": [
-            "vid_model"
+            "vid_model",
+            "edit_h3_model"
           ],
           "optional": false,
           "source": "https://huggingface.co/smhfacct/Minimax-H3-fl2va-ref2va-hybrid-models",
@@ -774,6 +775,25 @@
           ],
           "label_en": "MiniMax H3 · alternative Heretic encoder",
           "note_en": "Used in the current setup. Select this or the standard encoder."
+        },
+        {
+          "label": "MiniMax H3 Edit · Turbo 8-step",
+          "folder": "models/loras/MiniMax/",
+          "note": "Адаптер для редактирования фото.",
+          "slots": [
+            "edit_h3_turbo"
+          ],
+          "optional": false,
+          "source": "https://huggingface.co/Comfy-Org/MiniMax-H3/tree/main/loras",
+          "files": [
+            {
+              "name": "minimax_h3_fl2v_turbo_8step_v1.0_comfyui_bf16.safetensors",
+              "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/loras/minimax_h3_fl2v_turbo_8step_v1.0_comfyui_bf16.safetensors?download=true",
+              "path": "models/loras/MiniMax/minimax_h3_fl2v_turbo_8step_v1.0_comfyui_bf16.safetensors"
+            }
+          ],
+          "label_en": "MiniMax H3 Edit · Turbo 8-step",
+          "note_en": "Adapter for still-image editing."
         }
       ],
       "label_en": "🎬 Video"

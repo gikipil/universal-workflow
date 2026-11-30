@@ -1,6 +1,22 @@
 // SPDX-License-Identifier: AGPL-3.0-only
 // Universal Workflow English UI dictionary, gikipil 2026. Russian source keys.
 export default {
+  "Размер результата": "Output size",
+  "Размер из основного фото": "Match the main photo",
+  "Ручной размер": "Custom size",
+  "Дополнительные референсы": "Additional references",
+  "Дополнительные фото": "Additional photos",
+  "Выбери изображение.": "Choose an image.",
+  "MiniMax H3 принимает основной кадр и до восьми дополнительных фото.": "MiniMax H3 accepts the main image and up to eight additional photos.",
+  "Указывай дополнительные фото как <Picture 2>, <Picture 3> и далее.": "Refer to extra photos as <Picture 2>, <Picture 3>, and so on.",
+  "Шаги первого прохода": "First pass steps",
+  "Шаги финального расписания": "Final schedule steps",
+  "Финальные шаги": "Final steps",
+  "Сохранение исходного кадра": "Source fidelity",
+  "Модель MiniMax H3 Edit": "MiniMax H3 Edit model",
+  "Turbo-адаптер MiniMax H3 Edit": "MiniMax H3 Edit Turbo adapter",
+  "✏️ Редактирование · MiniMax H3": "✏️ Editing · MiniMax H3",
+  "Модель Hybrid и Turbo 8-step. Энкодер и Video VAE общие с вкладкой «Видео».": "Hybrid model and 8-step Turbo adapter. The encoder and Video VAE are shared with the Video tab.",
   "Заменить фото": "Replace photo",
   "Не удалось выбрать загруженное фото.": "Could not select the uploaded photo.",
   "Сила референса": "Reference strength",

@@ -1,8 +1,8 @@
 {
   "id": "6156223e-7f85-4578-923d-9d05cf820581",
   "revision": 0,
-  "last_node_id": 1736,
-  "last_link_id": 2006,
+  "last_node_id": 1754,
+  "last_link_id": 2037,
   "nodes": [
     {
       "id": 1585,
@@ -21031,7 +21031,7 @@
         {
           "name": "value0",
           "type": "IMAGE",
-          "link": 846,
+          "link": 2037,
           "shape": 7
         },
         {
@@ -21060,7 +21060,7 @@
         "Node name for S&R": "easy anythingIndexSwitch"
       },
       "widgets_values": [
-        0
+        1
       ],
       "color": "#233",
       "bgcolor": "#355"
@@ -22458,9 +22458,7 @@
         {
           "name": "IMAGE",
           "type": "IMAGE",
-          "links": [
-            846
-          ]
+          "links": []
         }
       ],
       "properties": {
@@ -54233,7 +54231,8 @@
           "name": "IMAGE",
           "type": "IMAGE",
           "links": [
-            529
+            529,
+            2012
           ]
         },
         {
@@ -54722,7 +54721,9 @@
           "name": "SEED",
           "type": "SEED",
           "links": [
-            544
+            544,
+            2026,
+            2031
           ]
         }
       ],
@@ -55504,7 +55505,25 @@
             903,
             904,
             905,
-            906
+            906,
+            1737,
+            1738,
+            1739,
+            1740,
+            1741,
+            1742,
+            1743,
+            1744,
+            1745,
+            1746,
+            1747,
+            1748,
+            1749,
+            1750,
+            1751,
+            1752,
+            1753,
+            1754
           ],
           "save": false,
           "maskFile": 509,
@@ -55514,7 +55533,7 @@
           "maskEnabled": false,
           "maskFor": "",
           "upscale": 549,
-          "backend": "qwen",
+          "backend": "krea",
           "adapter": "general",
           "qwenLora": 461,
           "kreaLora": 674,
@@ -55714,6 +55733,28 @@
               905,
               906
             ]
+          },
+          "minimax": {
+            "prepare": 1741,
+            "references": [
+              1742,
+              1743,
+              1744,
+              1745,
+              1746,
+              1747,
+              1748,
+              1749
+            ],
+            "model": 1737,
+            "turbo": 1738,
+            "lora": 1739,
+            "sampler": 1751,
+            "finishSampler": 1752,
+            "decode": 1753,
+            "frame": 1754,
+            "clip": 1414,
+            "vae": 1415
           }
         }
       },
@@ -55954,7 +55995,7 @@
         }
       },
       "widgets_values": [
-        "Qwen_Edit_%time_%counter",
+        "Edit_%time_%counter",
         "Edited",
         "png",
         true,
@@ -58983,7 +59024,8 @@
           "name": "STRING",
           "type": "STRING",
           "links": [
-            811
+            811,
+            2013
           ]
         }
       ],
@@ -75542,7 +75584,8 @@
           "name": "CLIP",
           "type": "CLIP",
           "links": [
-            1856
+            1856,
+            2010
           ]
         }
       ],
@@ -75584,7 +75627,9 @@
           "name": "VAE",
           "type": "VAE",
           "links": [
-            1858
+            1858,
+            2011,
+            2034
           ]
         }
       ],
@@ -78280,6 +78325,1361 @@
       ],
       "color": "#232",
       "bgcolor": "#353"
+    },
+    {
+      "id": 1737,
+      "type": "UNETLoader",
+      "title": "MiniMax H3 Edit · Hybrid",
+      "pos": [
+        46700,
+        12400
+      ],
+      "size": [
+        360,
+        90
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 1500,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "UNETLoader",
+        "nd_ui_src": {
+          "uid": "src_edit_h3_model",
+          "tag": "edit-h3_model"
+        }
+      },
+      "inputs": [
+        {
+          "name": "unet_name",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "unet_name"
+          }
+        },
+        {
+          "name": "weight_dtype",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "weight_dtype"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            2007
+          ]
+        }
+      ],
+      "widgets_values": [
+        "MiniMax\\minimax_h3_hybrid_fl2va_ref2va_b25-49-int8.safetensors",
+        "default"
+      ],
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 1738,
+      "type": "LoraLoaderBypassModelOnly",
+      "title": "MiniMax H3 Edit · Turbo 8-step",
+      "pos": [
+        47380,
+        12400
+      ],
+      "size": [
+        440,
+        166
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 1501,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 2009
+        },
+        {
+          "name": "lora_name",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "lora_name"
+          }
+        },
+        {
+          "name": "strength_model",
+          "type": "FLOAT",
+          "link": null,
+          "widget": {
+            "name": "strength_model"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            2023,
+            2028
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LoraLoaderBypassModelOnly",
+        "nd_ui_src": {
+          "uid": "src_edit_h3_turbo",
+          "tag": "edit-h3_turbo"
+        }
+      },
+      "widgets_values": [
+        "MiniMax\\minimax_h3_fl2v_turbo_8step_v1.0_comfyui_bf16.safetensors",
+        1.1
+      ],
+      "color": "#323",
+      "bgcolor": "#535"
+    },
+    {
+      "id": 1739,
+      "type": "Power Lora Loader (rgthree)",
+      "title": "MiniMax H3 Edit · LoRA",
+      "pos": [
+        47050,
+        12400
+      ],
+      "size": [
+        340,
+        350
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 1502,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 2008,
+          "shape": 7
+        },
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": null,
+          "shape": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            2009
+          ]
+        },
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "Power Lora Loader (rgthree)",
+        "nd_ui_constant_loras": 0,
+        "nd_ui_user_lora_count": 5,
+        "nd_ui_user_lora_ids": [
+          "user_1",
+          "user_2",
+          "user_3",
+          "user_4",
+          "user_5"
+        ]
+      },
+      "widgets_values": [
+        {},
+        {
+          "type": "PowerLoraLoaderHeaderWidget"
+        },
+        {
+          "on": false,
+          "lora": "None",
+          "strength": 1,
+          "strengthTwo": null
+        },
+        {
+          "on": false,
+          "lora": "None",
+          "strength": 1,
+          "strengthTwo": null
+        },
+        {
+          "on": false,
+          "lora": "None",
+          "strength": 1,
+          "strengthTwo": null
+        },
+        {
+          "on": false,
+          "lora": "None",
+          "strength": 1,
+          "strengthTwo": null
+        },
+        {
+          "on": false,
+          "lora": "None",
+          "strength": 1,
+          "strengthTwo": null
+        },
+        {},
+        ""
+      ],
+      "color": "#323",
+      "bgcolor": "#535"
+    },
+    {
+      "id": 1740,
+      "type": "MiniMaxH3SigmaShift",
+      "pos": [
+        46700,
+        12620
+      ],
+      "size": [
+        305,
+        110
+      ],
+      "flags": {},
+      "order": 1503,
+      "mode": 0,
+      "title": "MiniMax H3 Edit · Sigma shift",
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 2007
+        },
+        {
+          "name": "shift_video",
+          "type": "FLOAT",
+          "link": null,
+          "widget": {
+            "name": "shift_video"
+          }
+        },
+        {
+          "name": "shift_audio",
+          "type": "FLOAT",
+          "link": null,
+          "widget": {
+            "name": "shift_audio"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            2008
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "MiniMaxH3SigmaShift"
+      },
+      "widgets_values": [
+        12,
+        3
+      ]
+    },
+    {
+      "id": 1741,
+      "type": "H3ReferenceEditPrepare",
+      "pos": [
+        47050,
+        12830
+      ],
+      "size": [
+        305,
+        510
+      ],
+      "flags": {},
+      "order": 1504,
+      "mode": 0,
+      "title": "MiniMax H3 · Reference edit",
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 2010
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 2011
+        },
+        {
+          "name": "source_image",
+          "type": "IMAGE",
+          "link": 2012
+        },
+        {
+          "name": "edit_instruction",
+          "type": "STRING",
+          "link": 2013,
+          "widget": {
+            "name": "edit_instruction"
+          }
+        },
+        {
+          "name": "width",
+          "type": "INT",
+          "link": null,
+          "widget": {
+            "name": "width"
+          }
+        },
+        {
+          "name": "height",
+          "type": "INT",
+          "link": null,
+          "widget": {
+            "name": "height"
+          }
+        },
+        {
+          "name": "quality_profile",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "quality_profile"
+          }
+        },
+        {
+          "name": "source_fidelity",
+          "type": "FLOAT",
+          "link": null,
+          "widget": {
+            "name": "source_fidelity"
+          }
+        },
+        {
+          "name": "source_fit",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "source_fit"
+          }
+        },
+        {
+          "name": "reference_detail",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "reference_detail"
+          }
+        },
+        {
+          "name": "optimize_for_still",
+          "type": "BOOLEAN",
+          "link": null,
+          "widget": {
+            "name": "optimize_for_still"
+          }
+        },
+        {
+          "name": "reference_image_2",
+          "type": "IMAGE",
+          "link": 2014
+        },
+        {
+          "name": "reference_image_3",
+          "type": "IMAGE",
+          "link": 2015
+        },
+        {
+          "name": "reference_image_4",
+          "type": "IMAGE",
+          "link": 2016
+        },
+        {
+          "name": "reference_image_5",
+          "type": "IMAGE",
+          "link": 2017
+        },
+        {
+          "name": "reference_image_6",
+          "type": "IMAGE",
+          "link": 2018
+        },
+        {
+          "name": "reference_image_7",
+          "type": "IMAGE",
+          "link": 2019
+        },
+        {
+          "name": "reference_image_8",
+          "type": "IMAGE",
+          "link": 2020
+        },
+        {
+          "name": "reference_image_9",
+          "type": "IMAGE",
+          "link": 2021
+        }
+      ],
+      "outputs": [
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "links": [
+            2022,
+            2024,
+            2029
+          ]
+        },
+        {
+          "name": "h3_latent",
+          "type": "LATENT",
+          "links": [
+            2027
+          ]
+        },
+        {
+          "name": "fitted_source",
+          "type": "IMAGE",
+          "links": []
+        },
+        {
+          "name": "requested_frames",
+          "type": "INT",
+          "links": []
+        },
+        {
+          "name": "image_prompt",
+          "type": "STRING",
+          "links": []
+        },
+        {
+          "name": "run_info",
+          "type": "STRING",
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "H3ReferenceEditPrepare"
+      },
+      "widgets_values": [
+        "",
+        1024,
+        1536,
+        "recommended | 5 frames",
+        0.05,
+        "contain_pad",
+        "match_generation_area",
+        true
+      ]
+    },
+    {
+      "id": 1742,
+      "type": "LoadImage",
+      "title": "MiniMax H3 · Picture 2",
+      "pos": [
+        46700,
+        12850
+      ],
+      "size": [
+        340,
+        300
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 1505,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "image",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "image"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            2014
+          ]
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LoadImage"
+      },
+      "widgets_values": [
+        "universal-local-empty-mask.png"
+      ],
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 1743,
+      "type": "LoadImage",
+      "title": "MiniMax H3 · Picture 3",
+      "pos": [
+        46700,
+        12980
+      ],
+      "size": [
+        340,
+        300
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 1506,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "image",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "image"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            2015
+          ]
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LoadImage"
+      },
+      "widgets_values": [
+        "universal-local-empty-mask.png"
+      ],
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 1744,
+      "type": "LoadImage",
+      "title": "MiniMax H3 · Picture 4",
+      "pos": [
+        46700,
+        13110
+      ],
+      "size": [
+        340,
+        300
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 1507,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "image",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "image"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            2016
+          ]
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LoadImage"
+      },
+      "widgets_values": [
+        "universal-local-empty-mask.png"
+      ],
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 1745,
+      "type": "LoadImage",
+      "title": "MiniMax H3 · Picture 5",
+      "pos": [
+        46700,
+        13240
+      ],
+      "size": [
+        340,
+        300
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 1508,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "image",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "image"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            2017
+          ]
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LoadImage"
+      },
+      "widgets_values": [
+        "universal-local-empty-mask.png"
+      ],
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 1746,
+      "type": "LoadImage",
+      "title": "MiniMax H3 · Picture 6",
+      "pos": [
+        46700,
+        13370
+      ],
+      "size": [
+        340,
+        300
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 1509,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "image",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "image"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            2018
+          ]
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LoadImage"
+      },
+      "widgets_values": [
+        "universal-local-empty-mask.png"
+      ],
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 1747,
+      "type": "LoadImage",
+      "title": "MiniMax H3 · Picture 7",
+      "pos": [
+        46700,
+        13500
+      ],
+      "size": [
+        340,
+        300
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 1510,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "image",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "image"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            2019
+          ]
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LoadImage"
+      },
+      "widgets_values": [
+        "universal-local-empty-mask.png"
+      ],
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 1748,
+      "type": "LoadImage",
+      "title": "MiniMax H3 · Picture 8",
+      "pos": [
+        46700,
+        13630
+      ],
+      "size": [
+        340,
+        300
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 1511,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "image",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "image"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            2020
+          ]
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LoadImage"
+      },
+      "widgets_values": [
+        "universal-local-empty-mask.png"
+      ],
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 1749,
+      "type": "LoadImage",
+      "title": "MiniMax H3 · Picture 9",
+      "pos": [
+        46700,
+        13760
+      ],
+      "size": [
+        340,
+        300
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 1512,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "image",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "image"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            2021
+          ]
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LoadImage"
+      },
+      "widgets_values": [
+        "universal-local-empty-mask.png"
+      ],
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 1750,
+      "type": "ConditioningZeroOut",
+      "pos": [
+        47380,
+        12780
+      ],
+      "size": [
+        305,
+        80
+      ],
+      "flags": {},
+      "order": 1513,
+      "mode": 0,
+      "title": "MiniMax H3 · Zero conditioning",
+      "inputs": [
+        {
+          "name": "conditioning",
+          "type": "CONDITIONING",
+          "link": 2022
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "links": [
+            2025,
+            2030
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "ConditioningZeroOut"
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 1751,
+      "type": "KSamplerAdvanced",
+      "pos": [
+        47380,
+        12910
+      ],
+      "size": [
+        305,
+        360
+      ],
+      "flags": {},
+      "order": 1514,
+      "mode": 0,
+      "title": "MiniMax H3 · Pass 1",
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 2023
+        },
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 2024
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 2025
+        },
+        {
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 2027
+        },
+        {
+          "name": "add_noise",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "add_noise"
+          }
+        },
+        {
+          "name": "noise_seed",
+          "type": "INT",
+          "link": 2026,
+          "widget": {
+            "name": "noise_seed"
+          }
+        },
+        {
+          "name": "steps",
+          "type": "INT",
+          "link": null,
+          "widget": {
+            "name": "steps"
+          }
+        },
+        {
+          "name": "cfg",
+          "type": "FLOAT",
+          "link": null,
+          "widget": {
+            "name": "cfg"
+          }
+        },
+        {
+          "name": "sampler_name",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "sampler_name"
+          }
+        },
+        {
+          "name": "scheduler",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "scheduler"
+          }
+        },
+        {
+          "name": "start_at_step",
+          "type": "INT",
+          "link": null,
+          "widget": {
+            "name": "start_at_step"
+          }
+        },
+        {
+          "name": "end_at_step",
+          "type": "INT",
+          "link": null,
+          "widget": {
+            "name": "end_at_step"
+          }
+        },
+        {
+          "name": "return_with_leftover_noise",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "return_with_leftover_noise"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            2032
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "KSamplerAdvanced"
+      },
+      "widgets_values": [
+        "enable",
+        42,
+        "fixed",
+        8,
+        1,
+        "euler_ancestral",
+        "beta",
+        0,
+        10000,
+        "disable"
+      ]
+    },
+    {
+      "id": 1752,
+      "type": "KSamplerAdvanced",
+      "pos": [
+        47720,
+        12910
+      ],
+      "size": [
+        305,
+        360
+      ],
+      "flags": {},
+      "order": 1515,
+      "mode": 0,
+      "title": "MiniMax H3 · Pass 2",
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 2028
+        },
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 2029
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 2030
+        },
+        {
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 2032
+        },
+        {
+          "name": "add_noise",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "add_noise"
+          }
+        },
+        {
+          "name": "noise_seed",
+          "type": "INT",
+          "link": 2031,
+          "widget": {
+            "name": "noise_seed"
+          }
+        },
+        {
+          "name": "steps",
+          "type": "INT",
+          "link": null,
+          "widget": {
+            "name": "steps"
+          }
+        },
+        {
+          "name": "cfg",
+          "type": "FLOAT",
+          "link": null,
+          "widget": {
+            "name": "cfg"
+          }
+        },
+        {
+          "name": "sampler_name",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "sampler_name"
+          }
+        },
+        {
+          "name": "scheduler",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "scheduler"
+          }
+        },
+        {
+          "name": "start_at_step",
+          "type": "INT",
+          "link": null,
+          "widget": {
+            "name": "start_at_step"
+          }
+        },
+        {
+          "name": "end_at_step",
+          "type": "INT",
+          "link": null,
+          "widget": {
+            "name": "end_at_step"
+          }
+        },
+        {
+          "name": "return_with_leftover_noise",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "return_with_leftover_noise"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            2033
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "KSamplerAdvanced"
+      },
+      "widgets_values": [
+        "enable",
+        42,
+        "fixed",
+        24,
+        1,
+        "euler_ancestral",
+        "beta",
+        22,
+        10000,
+        "disable"
+      ]
+    },
+    {
+      "id": 1753,
+      "type": "H3ImageDecode",
+      "pos": [
+        48060,
+        12910
+      ],
+      "size": [
+        305,
+        85
+      ],
+      "flags": {},
+      "order": 1516,
+      "mode": 0,
+      "title": "MiniMax H3 · Exact frame decode",
+      "inputs": [
+        {
+          "name": "samples",
+          "type": "LATENT",
+          "link": 2033
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 2034
+        }
+      ],
+      "outputs": [
+        {
+          "name": "frames",
+          "type": "IMAGE",
+          "links": [
+            2035
+          ]
+        },
+        {
+          "name": "decoded_frames",
+          "type": "INT",
+          "links": []
+        },
+        {
+          "name": "decode_info",
+          "type": "STRING",
+          "links": []
+        },
+        {
+          "name": "recommended_index",
+          "type": "INT",
+          "links": [
+            2036
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "H3ImageDecode"
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 1754,
+      "type": "H3ImageFrameSelector",
+      "pos": [
+        48410,
+        12910
+      ],
+      "size": [
+        305,
+        285
+      ],
+      "flags": {},
+      "order": 1517,
+      "mode": 0,
+      "title": "MiniMax H3 · Best still",
+      "inputs": [
+        {
+          "name": "frames",
+          "type": "IMAGE",
+          "link": 2035
+        },
+        {
+          "name": "strategy",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "strategy"
+          }
+        },
+        {
+          "name": "manual_index",
+          "type": "INT",
+          "link": null,
+          "widget": {
+            "name": "manual_index"
+          }
+        },
+        {
+          "name": "skip_first_frames",
+          "type": "INT",
+          "link": null,
+          "widget": {
+            "name": "skip_first_frames"
+          }
+        },
+        {
+          "name": "candidate_start",
+          "type": "FLOAT",
+          "link": null,
+          "widget": {
+            "name": "candidate_start"
+          }
+        },
+        {
+          "name": "candidate_end",
+          "type": "FLOAT",
+          "link": null,
+          "widget": {
+            "name": "candidate_end"
+          }
+        },
+        {
+          "name": "similarity_weight",
+          "type": "FLOAT",
+          "link": null,
+          "widget": {
+            "name": "similarity_weight"
+          }
+        },
+        {
+          "name": "top_k",
+          "type": "INT",
+          "link": null,
+          "widget": {
+            "name": "top_k"
+          }
+        },
+        {
+          "name": "emit_candidate_batch",
+          "type": "BOOLEAN",
+          "link": null,
+          "widget": {
+            "name": "emit_candidate_batch"
+          }
+        },
+        {
+          "name": "recommended_index",
+          "type": "INT",
+          "link": 2036
+        }
+      ],
+      "outputs": [
+        {
+          "name": "selected_image",
+          "type": "IMAGE",
+          "links": [
+            2037
+          ]
+        },
+        {
+          "name": "selected_index",
+          "type": "INT",
+          "links": []
+        },
+        {
+          "name": "selection_info",
+          "type": "STRING",
+          "links": []
+        },
+        {
+          "name": "candidate_batch_debug",
+          "type": "IMAGE",
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "H3ImageFrameSelector"
+      },
+      "widgets_values": [
+        "best_quality",
+        0,
+        0,
+        0,
+        1,
+        0.25,
+        4,
+        false
+      ]
     }
   ],
   "links": [
@@ -83082,14 +84482,6 @@
       686,
       1,
       "VAE"
-    ],
-    [
-      846,
-      723,
-      0,
-      687,
-      1,
-      "IMAGE"
     ],
     [
       847,
@@ -88482,6 +89874,254 @@
       1736,
       0,
       "BOOLEAN"
+    ],
+    [
+      2007,
+      1737,
+      0,
+      1740,
+      0,
+      "MODEL"
+    ],
+    [
+      2008,
+      1740,
+      0,
+      1739,
+      0,
+      "MODEL"
+    ],
+    [
+      2009,
+      1739,
+      0,
+      1738,
+      0,
+      "MODEL"
+    ],
+    [
+      2010,
+      1414,
+      0,
+      1741,
+      0,
+      "CLIP"
+    ],
+    [
+      2011,
+      1415,
+      0,
+      1741,
+      1,
+      "VAE"
+    ],
+    [
+      2012,
+      456,
+      0,
+      1741,
+      2,
+      "IMAGE"
+    ],
+    [
+      2013,
+      673,
+      0,
+      1741,
+      3,
+      "STRING"
+    ],
+    [
+      2014,
+      1742,
+      0,
+      1741,
+      11,
+      "IMAGE"
+    ],
+    [
+      2015,
+      1743,
+      0,
+      1741,
+      12,
+      "IMAGE"
+    ],
+    [
+      2016,
+      1744,
+      0,
+      1741,
+      13,
+      "IMAGE"
+    ],
+    [
+      2017,
+      1745,
+      0,
+      1741,
+      14,
+      "IMAGE"
+    ],
+    [
+      2018,
+      1746,
+      0,
+      1741,
+      15,
+      "IMAGE"
+    ],
+    [
+      2019,
+      1747,
+      0,
+      1741,
+      16,
+      "IMAGE"
+    ],
+    [
+      2020,
+      1748,
+      0,
+      1741,
+      17,
+      "IMAGE"
+    ],
+    [
+      2021,
+      1749,
+      0,
+      1741,
+      18,
+      "IMAGE"
+    ],
+    [
+      2022,
+      1741,
+      0,
+      1750,
+      0,
+      "CONDITIONING"
+    ],
+    [
+      2023,
+      1738,
+      0,
+      1751,
+      0,
+      "MODEL"
+    ],
+    [
+      2024,
+      1741,
+      0,
+      1751,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      2025,
+      1750,
+      0,
+      1751,
+      2,
+      "CONDITIONING"
+    ],
+    [
+      2026,
+      464,
+      0,
+      1751,
+      5,
+      "SEED"
+    ],
+    [
+      2027,
+      1741,
+      1,
+      1751,
+      3,
+      "LATENT"
+    ],
+    [
+      2028,
+      1738,
+      0,
+      1752,
+      0,
+      "MODEL"
+    ],
+    [
+      2029,
+      1741,
+      0,
+      1752,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      2030,
+      1750,
+      0,
+      1752,
+      2,
+      "CONDITIONING"
+    ],
+    [
+      2031,
+      464,
+      0,
+      1752,
+      5,
+      "SEED"
+    ],
+    [
+      2032,
+      1751,
+      0,
+      1752,
+      3,
+      "LATENT"
+    ],
+    [
+      2033,
+      1752,
+      0,
+      1753,
+      0,
+      "LATENT"
+    ],
+    [
+      2034,
+      1415,
+      0,
+      1753,
+      1,
+      "VAE"
+    ],
+    [
+      2035,
+      1753,
+      0,
+      1754,
+      0,
+      "IMAGE"
+    ],
+    [
+      2036,
+      1753,
+      3,
+      1754,
+      9,
+      "INT"
+    ],
+    [
+      2037,
+      1754,
+      0,
+      687,
+      1,
+      "IMAGE"
     ]
   ],
   "groups": [
@@ -89343,6 +90983,19 @@
         720
       ],
       "color": "#2f5b58",
+      "font_size": 24,
+      "flags": {}
+    },
+    {
+      "id": 22,
+      "title": "MiniMax H3 · Image editing",
+      "bounding": [
+        46680,
+        12325,
+        2030,
+        1770
+      ],
+      "color": "#476f82",
       "font_size": 24,
       "flags": {}
     }
@@ -90617,6 +92270,18 @@
           "tag": "video-gguf-model",
           "class": "UniversalMiniMaxGGUF",
           "title": "🧠 MiniMax H3 · GGUF"
+        },
+        {
+          "uid": "src_edit_h3_model",
+          "tag": "edit-h3_model",
+          "class": "UNETLoader",
+          "title": "MiniMax H3 Edit · Hybrid"
+        },
+        {
+          "uid": "src_edit_h3_turbo",
+          "tag": "edit-h3_turbo",
+          "class": "LoraLoaderBypassModelOnly",
+          "title": "MiniMax H3 Edit · Turbo 8-step"
         }
       ],
       "pages": [
@@ -90648,7 +92313,7 @@
           "id": "p_edit",
           "name": "Редактирование",
           "kind": "page",
-          "len": 1432,
+          "len": 1380,
           "control": {
             "nodes": [],
             "groups": [],
@@ -90744,7 +92409,7 @@
           "locked": true,
           "slots": {},
           "props": {
-            "text": "🧩 Универсальный воркфлоу · v2.0.5",
+            "text": "🧩 Универсальный воркфлоу · v2.1.0",
             "size": "M",
             "align": "left"
           },
@@ -92251,6 +93916,16 @@
               "src": "src_video_gguf_model",
               "kind": "widget",
               "name": "unet_name"
+            },
+            "edit_h3_model": {
+              "src": "src_edit_h3_model",
+              "kind": "widget",
+              "name": "unet_name"
+            },
+            "edit_h3_turbo": {
+              "src": "src_edit_h3_turbo",
+              "kind": "widget",
+              "name": "lora_name"
             }
           },
           "props": {
@@ -93073,7 +94748,7 @@
           "locked": true,
           "slots": {},
           "props": {
-            "text": "🧩 Универсальный воркфлоу · v2.0.5",
+            "text": "🧩 Универсальный воркфлоу · v2.1.0",
             "size": "M",
             "align": "left"
           },
@@ -93445,6 +95120,16 @@
               "src": "src_video_gguf_model",
               "kind": "widget",
               "name": "unet_name"
+            },
+            "edit_h3_model": {
+              "src": "src_edit_h3_model",
+              "kind": "widget",
+              "name": "unet_name"
+            },
+            "edit_h3_turbo": {
+              "src": "src_edit_h3_turbo",
+              "kind": "widget",
+              "name": "lora_name"
             }
           },
           "props": {
@@ -93967,7 +95652,7 @@
           "locked": true,
           "slots": {},
           "props": {
-            "text": "🧩 Универсальный воркфлоу · v2.0.5",
+            "text": "🧩 Универсальный воркфлоу · v2.1.0",
             "size": "M",
             "align": "left"
           },
@@ -94339,6 +96024,16 @@
               "src": "src_video_gguf_model",
               "kind": "widget",
               "name": "unet_name"
+            },
+            "edit_h3_model": {
+              "src": "src_edit_h3_model",
+              "kind": "widget",
+              "name": "unet_name"
+            },
+            "edit_h3_turbo": {
+              "src": "src_edit_h3_turbo",
+              "kind": "widget",
+              "name": "lora_name"
             }
           },
           "props": {
@@ -94434,10 +96129,21 @@
               "src": "src_edit_reference",
               "kind": "widget",
               "name": "image"
+            },
+            "config": {
+              "src": "src_edit_controller",
+              "kind": "widget",
+              "name": "factory_edit_config"
+            },
+            "media": {
+              "src": "src_edit_controller",
+              "kind": "widget",
+              "name": "factory_edit_media"
             }
           },
           "props": {
-            "label": "📎 Референс · Picture 2 · необязательно"
+            "label": "Дополнительные референсы",
+            "flowBaseH": 48
           },
           "look": {
             "style": null,
@@ -94466,7 +96172,7 @@
           "type": "seed",
           "page": "p_edit",
           "x": 24,
-          "y": 664,
+          "y": 496,
           "w": 336,
           "h": 88,
           "z": 2,
@@ -94515,9 +96221,9 @@
           "type": "factoryedit_v070",
           "page": "p_edit",
           "x": 24,
-          "y": 764,
+          "y": 596,
           "w": 336,
-          "h": 168,
+          "h": 284,
           "z": 2,
           "parent": null,
           "hidden": false,
@@ -94558,21 +96264,6 @@
               "kind": "widget",
               "name": "power_lora_1.lora"
             },
-            "status_edit_model": {
-              "src": "src_edit_model",
-              "kind": "widget",
-              "name": "unet_name"
-            },
-            "status_edit_clip": {
-              "src": "src_edit_clip",
-              "kind": "widget",
-              "name": "clip_name"
-            },
-            "status_edit_vae": {
-              "src": "src_edit_vae",
-              "kind": "widget",
-              "name": "vae_name"
-            },
             "status_edit_q21_model": {
               "src": "src_edit_q21_model",
               "kind": "widget",
@@ -94597,6 +96288,26 @@
               "src": "src_edit_controller",
               "kind": "widget",
               "name": "factory_edit_identity_file"
+            },
+            "status_edit_h3_model": {
+              "src": "src_edit_h3_model",
+              "kind": "widget",
+              "name": "unet_name"
+            },
+            "status_edit_h3_turbo": {
+              "src": "src_edit_h3_turbo",
+              "kind": "widget",
+              "name": "lora_name"
+            },
+            "status_vid_clip": {
+              "src": "src_video_clip",
+              "kind": "widget",
+              "name": "clip_name"
+            },
+            "status_vid_video_vae": {
+              "src": "src_video_vv",
+              "kind": "widget",
+              "name": "vae_name"
             }
           },
           "props": {},
@@ -94627,7 +96338,7 @@
           "type": "spoiler",
           "page": "p_edit",
           "x": 24,
-          "y": 944,
+          "y": 892,
           "w": 336,
           "h": 48,
           "z": 2,
@@ -95003,7 +96714,7 @@
           "type": "factoryeditpreset_v070",
           "page": "p_edit",
           "x": 24,
-          "y": 1128,
+          "y": 1076,
           "w": 1152,
           "h": 52,
           "z": 2,
@@ -95020,6 +96731,16 @@
               "src": "src_edit_reference",
               "kind": "widget",
               "name": "image"
+            },
+            "config": {
+              "src": "src_edit_controller",
+              "kind": "widget",
+              "name": "factory_edit_config"
+            },
+            "media": {
+              "src": "src_edit_controller",
+              "kind": "widget",
+              "name": "factory_edit_media"
             }
           },
           "props": {
@@ -95053,7 +96774,7 @@
           "type": "prompt",
           "page": "p_edit",
           "x": 24,
-          "y": 1192,
+          "y": 1140,
           "w": 1152,
           "h": 144,
           "z": 2,
@@ -95098,7 +96819,7 @@
           "type": "factoryeditrun_v070",
           "page": "p_edit",
           "x": 24,
-          "y": 1348,
+          "y": 1296,
           "w": 1152,
           "h": 56,
           "z": 2,
@@ -95305,7 +97026,7 @@
           "locked": true,
           "slots": {},
           "props": {
-            "text": "🧩 Универсальный воркфлоу · v2.0.5",
+            "text": "🧩 Универсальный воркфлоу · v2.1.0",
             "size": "M",
             "align": "left"
           },
@@ -95677,6 +97398,16 @@
               "src": "src_video_gguf_model",
               "kind": "widget",
               "name": "unet_name"
+            },
+            "edit_h3_model": {
+              "src": "src_edit_h3_model",
+              "kind": "widget",
+              "name": "unet_name"
+            },
+            "edit_h3_turbo": {
+              "src": "src_edit_h3_turbo",
+              "kind": "widget",
+              "name": "lora_name"
             }
           },
           "props": {
@@ -96652,7 +98383,7 @@
           "locked": true,
           "slots": {},
           "props": {
-            "text": "↔️ Дорисовка за границами кадра · v2.0.5",
+            "text": "↔️ Дорисовка за границами кадра · v2.1.0",
             "size": "M",
             "align": "left"
           },
@@ -97024,6 +98755,16 @@
               "src": "src_video_gguf_model",
               "kind": "widget",
               "name": "unet_name"
+            },
+            "edit_h3_model": {
+              "src": "src_edit_h3_model",
+              "kind": "widget",
+              "name": "unet_name"
+            },
+            "edit_h3_turbo": {
+              "src": "src_edit_h3_turbo",
+              "kind": "widget",
+              "name": "lora_name"
             }
           },
           "props": {
@@ -98588,7 +100329,7 @@
           "locked": true,
           "slots": {},
           "props": {
-            "text": "🧩 Универсальный воркфлоу · v2.0.5",
+            "text": "🧩 Универсальный воркфлоу · v2.1.0",
             "size": "M",
             "align": "left"
           },
@@ -98960,6 +100701,16 @@
               "src": "src_video_gguf_model",
               "kind": "widget",
               "name": "unet_name"
+            },
+            "edit_h3_model": {
+              "src": "src_edit_h3_model",
+              "kind": "widget",
+              "name": "unet_name"
+            },
+            "edit_h3_turbo": {
+              "src": "src_edit_h3_turbo",
+              "kind": "widget",
+              "name": "lora_name"
             }
           },
           "props": {
@@ -99235,7 +100986,7 @@
           "locked": true,
           "slots": {},
           "props": {
-            "text": "🧩 Универсальный воркфлоу · v2.0.5",
+            "text": "🧩 Универсальный воркфлоу · v2.1.0",
             "size": "M",
             "align": "left"
           },
@@ -99607,6 +101358,16 @@
               "src": "src_video_gguf_model",
               "kind": "widget",
               "name": "unet_name"
+            },
+            "edit_h3_model": {
+              "src": "src_edit_h3_model",
+              "kind": "widget",
+              "name": "unet_name"
+            },
+            "edit_h3_turbo": {
+              "src": "src_edit_h3_turbo",
+              "kind": "widget",
+              "name": "lora_name"
             }
           },
           "props": {
@@ -99814,7 +101575,7 @@
           "locked": true,
           "slots": {},
           "props": {
-            "text": "🎬 Видео · MiniMax H3 · v2.0.5",
+            "text": "🎬 Видео · MiniMax H3 · v2.1.0",
             "size": "M",
             "align": "left"
           },
@@ -100186,6 +101947,16 @@
               "src": "src_video_gguf_model",
               "kind": "widget",
               "name": "unet_name"
+            },
+            "edit_h3_model": {
+              "src": "src_edit_h3_model",
+              "kind": "widget",
+              "name": "unet_name"
+            },
+            "edit_h3_turbo": {
+              "src": "src_edit_h3_turbo",
+              "kind": "widget",
+              "name": "lora_name"
             }
           },
           "props": {
@@ -100818,7 +102589,7 @@
           "locked": true,
           "slots": {},
           "props": {
-            "text": "🎬 Звук · Higgs v3 · v2.0.5",
+            "text": "🎬 Звук · Higgs v3 · v2.1.0",
             "size": "M",
             "align": "left"
           },
@@ -101190,6 +102961,16 @@
               "src": "src_video_gguf_model",
               "kind": "widget",
               "name": "unet_name"
+            },
+            "edit_h3_model": {
+              "src": "src_edit_h3_model",
+              "kind": "widget",
+              "name": "unet_name"
+            },
+            "edit_h3_turbo": {
+              "src": "src_edit_h3_turbo",
+              "kind": "widget",
+              "name": "lora_name"
             }
           },
           "props": {
@@ -101918,7 +103699,7 @@
           "type": "spoiler",
           "page": "p_edit",
           "x": 24,
-          "y": 1004,
+          "y": 952,
           "w": 336,
           "h": 48,
           "z": 1,
@@ -101965,7 +103746,7 @@
           "type": "spoiler",
           "page": "p_edit",
           "x": 24,
-          "y": 1068,
+          "y": 1016,
           "w": 336,
           "h": 48,
           "z": 1,

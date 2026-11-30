@@ -669,7 +669,8 @@ export const MODEL_DOWNLOADS=[
         "folder": "models/diffusion_models/MiniMax/",
         "note": "",
         "slots": [
-          "vid_model"
+          "vid_model",
+          "edit_h3_model"
         ],
         "optional": false,
         "source": "https://huggingface.co/smhfacct/Minimax-H3-fl2va-ref2va-hybrid-models",
@@ -678,6 +679,25 @@ export const MODEL_DOWNLOADS=[
             "name": "minimax_h3_hybrid_fl2va_ref2va_b25-49-int8.safetensors",
             "url": "https://huggingface.co/smhfacct/Minimax-H3-fl2va-ref2va-hybrid-models/resolve/main/minimax_h3_hybrid_fl2va_ref2va_b25-49-int8.safetensors?download=true",
             "path": "models/diffusion_models/MiniMax/minimax_h3_hybrid_fl2va_ref2va_b25-49-int8.safetensors"
+          }
+        ]
+      },
+      {
+        "label": "MiniMax H3 · облегчённая Hybrid GGUF Q4_0",
+        "label_en": "MiniMax H3 · lightweight Hybrid GGUF Q4_0",
+        "folder": "models/diffusion_models/MiniMax/",
+        "note": "Альтернатива INT8. Нужна только при включённом GGUF. Меньше весов в памяти не означает более быструю генерацию.",
+        "note_en": "INT8 alternative. Only needed when GGUF is enabled. Smaller weights do not guarantee faster generation.",
+        "slots": [
+          "vid_gguf_model"
+        ],
+        "optional": true,
+        "source": "https://huggingface.co/hoidhxd/MiniMax-H3-Hybrid-b25-49-GGUF",
+        "files": [
+          {
+            "name": "minimax_h3_hybrid_fl2va_ref2va_b25-49-Q4_0.gguf",
+            "url": "https://huggingface.co/hoidhxd/MiniMax-H3-Hybrid-b25-49-GGUF/resolve/main/minimax_h3_hybrid_fl2va_ref2va_b25-49-Q4_0.gguf?download=true",
+            "path": "models/diffusion_models/MiniMax/minimax_h3_hybrid_fl2va_ref2va_b25-49-Q4_0.gguf"
           }
         ]
       },
@@ -754,6 +774,25 @@ export const MODEL_DOWNLOADS=[
         ],
         "label_en": "MiniMax H3 · alternative Heretic encoder",
         "note_en": "Used in the current setup. Select this or the standard encoder."
+      },
+      {
+        "label": "MiniMax H3 Edit · Turbo 8-step",
+        "folder": "models/loras/MiniMax/",
+        "note": "Адаптер для редактирования фото.",
+        "slots": [
+          "edit_h3_turbo"
+        ],
+        "optional": false,
+        "source": "https://huggingface.co/Comfy-Org/MiniMax-H3/tree/main/loras",
+        "files": [
+          {
+            "name": "minimax_h3_fl2v_turbo_8step_v1.0_comfyui_bf16.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/loras/minimax_h3_fl2v_turbo_8step_v1.0_comfyui_bf16.safetensors?download=true",
+            "path": "models/loras/MiniMax/minimax_h3_fl2v_turbo_8step_v1.0_comfyui_bf16.safetensors"
+          }
+        ],
+        "label_en": "MiniMax H3 Edit · Turbo 8-step",
+        "note_en": "Adapter for still-image editing."
       }
     ],
     "label_en": "🎬 Video"

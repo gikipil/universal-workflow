@@ -1,6 +1,22 @@
 // SPDX-License-Identifier: AGPL-3.0-only
 // Universal Workflow interface translation, gikipil 2026.
 export default {
+  "Размер результата": "Tamaño de salida",
+  "Размер из основного фото": "Usar el tamaño de la foto principal",
+  "Ручной размер": "Tamaño personalizado",
+  "Дополнительные референсы": "Referencias adicionales",
+  "Дополнительные фото": "Fotos adicionales",
+  "Выбери изображение.": "Selecciona una imagen.",
+  "MiniMax H3 принимает основной кадр и до восьми дополнительных фото.": "MiniMax H3 admite la imagen principal y hasta ocho fotos adicionales.",
+  "Указывай дополнительные фото как <Picture 2>, <Picture 3> и далее.": "Usa <Picture 2>, <Picture 3>, etc. para las fotos adicionales.",
+  "Шаги первого прохода": "Pasos de la primera pasada",
+  "Шаги финального расписания": "Pasos del programa final",
+  "Финальные шаги": "Pasos finales",
+  "Сохранение исходного кадра": "Fidelidad a la foto original",
+  "Модель MiniMax H3 Edit": "Modelo MiniMax H3 Edit",
+  "Turbo-адаптер MiniMax H3 Edit": "Adaptador Turbo de MiniMax H3 Edit",
+  "✏️ Редактирование · MiniMax H3": "✏️ Edición · MiniMax H3",
+  "Модель Hybrid и Turbo 8-step. Энкодер и Video VAE общие с вкладкой «Видео».": "Modelo Hybrid y adaptador Turbo de 8 pasos. El codificador y el VAE se comparten con la pestaña Vídeo.",
   "Заменить фото": "Reemplazar foto",
   "Не удалось выбрать загруженное фото.": "No se pudo seleccionar la foto cargada.",
   "Сила референса": "Intensidad de la referencia",

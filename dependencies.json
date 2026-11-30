@@ -1,5 +1,5 @@
 {
-  "version": "2.0.5",
+  "version": "2.1.0",
   "comfyui_repository": "https://github.com/Comfy-Org/ComfyUI",
   "core_node_types": [
     "BasicScheduler",
@@ -318,6 +318,17 @@
       "node_types": [
         "AILab_QwenVL"
       ]
+    },
+    {
+      "folder": "minimax-h3-image-studio",
+      "repository": "https://github.com/astropuzzo/ComfyUI-MiniMax-H3-Image-Studio",
+      "tested_revision": "dd210e292d70dc8c63eca54f44d626a7f0e2450a",
+      "node_types": [
+        "H3ReferenceEditPrepare",
+        "H3ImageDecode",
+        "H3ImageFrameSelector"
+      ],
+      "tested_version": null
     }
   ],
   "bundled_nodes": [

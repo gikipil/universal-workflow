@@ -1,6 +1,6 @@
 {
-  "version": "2.0.5",
-  "workflow": "Universal-Workflow-v2.0.5.json",
+  "version": "2.1.0",
+  "workflow": "Universal-Workflow-v2.1.0.json",
   "comfy": {
     "repository": "https://github.com/Comfy-Org/ComfyUI",
     "revision": "73c9bad4d21e7addbe1d13bc92eee0f1431b017d"
@@ -268,6 +268,17 @@
       "node_types": [
         "H3SigmaRefiner"
       ]
+    },
+    {
+      "folder": "minimax-h3-image-studio",
+      "repository": "https://github.com/astropuzzo/ComfyUI-MiniMax-H3-Image-Studio",
+      "revision": "dd210e292d70dc8c63eca54f44d626a7f0e2450a",
+      "node_types": [
+        "H3ReferenceEditPrepare",
+        "H3ImageDecode",
+        "H3ImageFrameSelector"
+      ],
+      "bundled": false
     }
   ]
 }

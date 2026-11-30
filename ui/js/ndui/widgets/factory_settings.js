@@ -19,6 +19,7 @@ const MODEL_FIELDS = [
     ['out_k_model','Готовая модель Krea Turbo','diffusion_models'],
     ['edit_q21_model','Модель Qwen 2.1','diffusion_models'],['edit_q21_clip','Энкодер Qwen 2.1','text_encoders'],['edit_q21_vae','VAE Qwen 2.1','vae'],
     ['edit_krea_general','General Edit V2 · файл LoRA','loras'],['edit_krea_identity','Identity Edit V2 · файл LoRA','loras'],
+    ['edit_h3_model','Модель MiniMax H3 Edit','diffusion_models'],['edit_h3_turbo','Turbo-адаптер MiniMax H3 Edit','loras'],
     ['edit_model','Модель Qwen Edit 2511','diffusion_models'],['edit_clip','Энкодер Qwen Edit','text_encoders'],['edit_vae','VAE Qwen Edit','vae'],
     ['bg_model','Удаление фона · модель','auto'],
     ['pose_lora','OpenPose · служебная LoRA','loras'],['pose_bbox','Поза · детектор человека','auto'],['pose_estimator','Поза · детектор суставов','auto'],
@@ -116,7 +117,8 @@ export function openFactorySettings(ctx, onClose=()=>{}) {
     const pose=card(modelsGrid,'🦴 Поза по референсу','OpenPose LoRA подключается автоматически при включении позы. Детекторы извлекают скелет из фото.');
     const kreaEditor=card(modelsGrid,'✏️ Редактирование · Krea','Выбери файлы General Edit и Identity Edit. В настройках режима редактора переключается их назначение. Комплект Krea и Turbo-адаптер общие.');
     const qwen21Editor=card(modelsGrid,'✏️ Редактирование · Qwen 2.1','Отдельные модель, энкодер Qwen3-VL 8B и VAE Qwen 2.1. Комплект 2511 сюда не подходит. LoRA выбираются на вкладке редактора.');
-    const editor=card(modelsGrid,'✏️ Редактирование · Qwen 2511','Независимый комплект редактора. Обычные LoRA выбираются на вкладке редактирования.');
+    const editor=card(modelsGrid,'↔️ Дорисовка · Qwen 2511','Модели для режима Qwen 2511 во вкладке дорисовки.');
+    const h3Editor=ctx.w?.slots?.edit_h3_model?card(modelsGrid,'✏️ Редактирование · MiniMax H3','Модель Hybrid и Turbo 8-step. Энкодер и Video VAE общие с вкладкой «Видео».'):null;
     const audioCard=card(modelsGrid,'🔊 Звук · модели','Higgs и Whisper для голосовых референсов. Один выбор Whisper действует для обоих голосов. Голос по описанию использует отдельную фиксированную модель Qwen3-TTS VoiceDesign 1.7B из models/TTS/Qwen3-TTS.');
     const songCard=card(modelsGrid,'🎼 Звук · песни ACE-Step','Модель XL SFT, оба текстовых энкодера и Audio VAE существующего workflow для песен.');
     const videoCard=card(modelsGrid,'🎬 Видео · MiniMax H3',ctx.w?.slots?.vid_model?'Общая модель для текста и референсов. Генерация и рефайнер используют один Turbo-адаптер. Дополнительные LoRA выбираются во вкладке видео.':'REF использует референсы, FL — первый и последний кадр. Назначь файлы обеих моделей. Энкодер, VAE и Turbo-адаптер общие.');
@@ -124,8 +126,8 @@ export function openFactorySettings(ctx, onClose=()=>{}) {
     const background=card(modelsGrid,'🧽 Удаление фона','Отдельная функция. Выбор модели не меняет генерацию.');
     const upSeed=card(modelsGrid,'Апскейл · SeedVR','Общие DiT и VAE для генерации, редактирования и отдельного апскейла.');
     for (const [key,caption,folder] of MODEL_FIELDS) {
-        if(key.startsWith('vid_')&&!ctx.w?.slots?.[key])continue;
-        const container=key.startsWith('song_')?songCard:key.startsWith('aud_')?audioCard:key.startsWith('vid_')?videoCard:key==='out_k_model'?outpaint:key.startsWith('edit_q21_')?qwen21Editor:key.startsWith('edit_krea_')?kreaEditor:key.startsWith('edit_')?editor:key==='bg_model'?background:key.startsWith('pose_')?pose:key==='up_simple_model'||key==='up_ultimate_model'?upModels:key.startsWith('up_seed_')?upSeed:['sam_model','face_detector','hand_detector'].includes(key)?detection:key.includes('turbo')?turbo:key.startsWith('z_')?zimage:krea;
+        if((key.startsWith('vid_')||key.startsWith('edit_h3_'))&&!ctx.w?.slots?.[key])continue;
+        const container=key.startsWith('song_')?songCard:key.startsWith('aud_')?audioCard:key.startsWith('vid_')?videoCard:key==='out_k_model'?outpaint:key.startsWith('edit_h3_')?h3Editor:key.startsWith('edit_q21_')?qwen21Editor:key.startsWith('edit_krea_')?kreaEditor:key.startsWith('edit_')?editor:key==='bg_model'?background:key.startsWith('pose_')?pose:key==='up_simple_model'||key==='up_ultimate_model'?upModels:key.startsWith('up_seed_')?upSeed:['sam_model','face_detector','hand_detector'].includes(key)?detection:key.includes('turbo')?turbo:key.startsWith('z_')?zimage:krea;
         picker(container,key,caption,folder,key==='up_seed_dit'?value=>{if(/3b/i.test(String(value))){const state=ctx.info(key),node=state.p?.node||state.node,w=node?.widgets?.find(w=>w.name==='blocks_to_swap');if(w&&w.value>32){w.value=32;w.callback?.(32);node.graph?.change?.();}}}:undefined);
     }
     let captionCard=null;
