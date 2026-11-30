@@ -3,6 +3,8 @@
 // 61 shared labels adapted from ND UI Builder Chinese translations:
 // Copyright (c) 2026 Ivan Ovchinnikov (Neural Dreamer).
 export default {
+  "Заменить фото": "替换照片",
+  "Не удалось выбрать загруженное фото.": "无法选中已上传的照片。",
   "Сила референса": "参考图强度",
   "Разрешение анализа референса, px": "参考图分析分辨率，像素",
   "Проверь настройки референса Krea.": "请检查 Krea 参考图设置。",

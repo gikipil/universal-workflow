@@ -1,6 +1,8 @@
 // SPDX-License-Identifier: AGPL-3.0-only
 // Universal Workflow interface translation, gikipil 2026.
 export default {
+  "Заменить фото": "Remplacer la photo",
+  "Не удалось выбрать загруженное фото.": "Impossible de sélectionner la photo importée.",
   "Сила референса": "Intensité de la référence",
   "Разрешение анализа референса, px": "Résolution d’analyse de la référence, px",
   "Проверь настройки референса Krea.": "Vérifie les réglages de référence Krea.",

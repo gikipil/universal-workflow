@@ -1,5 +1,5 @@
 {
-  "version": "2.0.4",
+  "version": "2.0.5",
   "comfyui_repository": "https://github.com/Comfy-Org/ComfyUI",
   "core_node_types": [
     "BasicScheduler",
@@ -124,7 +124,7 @@
     {
       "folder": "comfyui_layerstyle",
       "repository": "https://github.com/chflame163/ComfyUI_LayerStyle",
-      "tested_version": "2.0.40",
+      "tested_version": "2.0.50",
       "tested_revision": null,
       "node_types": [
         "LayerUtility: ImageScaleByAspectRatio"

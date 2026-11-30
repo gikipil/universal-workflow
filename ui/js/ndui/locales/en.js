@@ -1,6 +1,8 @@
 // SPDX-License-Identifier: AGPL-3.0-only
 // Universal Workflow English UI dictionary, gikipil 2026. Russian source keys.
 export default {
+  "Заменить фото": "Replace photo",
+  "Не удалось выбрать загруженное фото.": "Could not select the uploaded photo.",
   "Сила референса": "Reference strength",
   "Разрешение анализа референса, px": "Reference analysis resolution, px",
   "Проверь настройки референса Krea.": "Check the Krea reference settings.",

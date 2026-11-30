@@ -9,7 +9,14 @@ import {factoryprogress_v037} from './factory_progress.js';
 import {factoryDialog,gearIcon} from './factory_dialog.js';
 import {queueBackground,backgroundProgress} from '../factory_background_run.js';
 const EMPTY='universal-local-empty-mask.png',modes=['RMBG-2.0','INSPYRENET','BEN','BEN2'];
-export const factoryphoto_v060={...simpleimage,type:'factoryphoto_v060',label:'Исходное фото',mount(ctx){const sub={...ctx,get:k=>ctx.get(k)===EMPTY?'':ctx.get(k),info:k=>{const s=ctx.info(k);return{...s,value:s.value===EMPTY?'':s.value}},prop:k=>k==='fit'?'contain':k==='pick'?false:k==='name'?true:ctx.prop(k)};const inst=simpleimage.mount(sub);for(const b of ctx.body.querySelector('.bar')?.querySelectorAll('button')||[])b.remove();const show=()=>{inst.update?.();const bar=ctx.body.querySelector('.bar');if(bar)bar.style.display=!ctx.get('image')||ctx.get('image')===EMPTY?'none':'flex';};show();return{...inst,update:show};}};
+export const factoryphoto_v060={...simpleimage,type:'factoryphoto_v060',label:'Исходное фото',mount(ctx){
+ const sub={...ctx,get:k=>ctx.get(k)===EMPTY?'':ctx.get(k),info:k=>{const s=ctx.info(k);return{...s,value:s.value===EMPTY?'':s.value}},prop:k=>k==='fit'?'contain':k==='pick'?false:k==='name'?true:ctx.prop(k)};
+ const inst=simpleimage.mount(sub),bar=ctx.body.querySelector('.bar');
+ if(!ctx.replacePhoto)bar?.querySelectorAll('button').forEach(button=>button.remove());
+ const show=()=>{inst.update?.();if(bar)bar.style.display=sub.get('image')?'flex':'none';};
+ show();
+ return{...inst,update:show};
+}};
 export const factoryalphaviewer_v060={...viewer,type:'factoryalphaviewer_v060',mount(ctx){const inst=viewer.mount(ctx),stage=ctx.body.querySelector('.ndk-media-main');if(stage)Object.assign(stage.style,{backgroundColor:'#20252d',backgroundImage:'linear-gradient(45deg,#ffffff0d 25%,transparent 25%),linear-gradient(-45deg,#ffffff0d 25%,transparent 25%),linear-gradient(45deg,transparent 75%,#ffffff0d 75%),linear-gradient(-45deg,transparent 75%,#ffffff0d 75%)',backgroundSize:'24px 24px',backgroundPosition:'0 0,0 12px,12px -12px,-12px 0'});return inst;}};
 export const factorybackgroundprogress_v060={...factoryprogress_v037,type:'factorybgprogress_v060',mount:ctx=>factoryprogress_v037.mount({...ctx,progress:backgroundProgress})};
 export const factorybackgroundrun_v060={...generate,type:'factorybgrun_v060',slots:[{id:'config',accepts:['STRING'],required:true}],mount(ctx){let d,alive=true;const inst=generate.mount({...ctx,queue:async n=>{const s=ctx.info('config'),node=s.p?.node||s.node;try{await queueBackground(node,n);}catch(e){if(!alive)return;d?.close();d=factoryDialog(ctx,{title:'Удаление фона',width:520});d.body.append(el('p','',e.message||String(e)));}}});return{...inst,destroy(){alive=false;inst.destroy?.();d?.close();}};}};
