@@ -28,7 +28,7 @@ Paths are relative to **ComfyUI/**. Download only the models you need. For bundl
 | --- | --- |
 | [qwen3vl_4b_fp8_scaled.safetensors](https://huggingface.co/Comfy-Org/Krea-2/resolve/main/text_encoders/qwen3vl_4b_fp8_scaled.safetensors?download=true) | `models/text_encoders/Krea2/qwen3vl_4b_fp8_scaled.safetensors` |
 
-### VAE Krea / Qwen Edit 2511
+### VAE Krea
 
 [Source / Источник](https://huggingface.co/Comfy-Org/Krea-2)
 
@@ -121,32 +121,6 @@ Previously renamed to ae_zimgturbo.safetensors.
 | [ae.safetensors](https://huggingface.co/Comfy-Org/z_image_turbo/resolve/main/split_files/vae/ae.safetensors?download=true) | `models/vae/ZImage/ae.safetensors` |
 
 ## ✏️ Editing & outpainting
-
-### Qwen Edit 2511 · FP8 Mixed
-
-[Source / Источник](https://huggingface.co/Comfy-Org/Qwen-Image-Edit)
-
-| Download / Скачать | Destination / Путь |
-| --- | --- |
-| [qwen_image_edit_2511_fp8mixed.safetensors](https://huggingface.co/Comfy-Org/Qwen-Image-Edit/resolve/main/split_files/diffusion_models/qwen_image_edit_2511_fp8mixed.safetensors?download=true) | `models/diffusion_models/Qwen/qwen_image_edit_2511_fp8mixed.safetensors` |
-
-### Qwen Edit 2511 text encoder
-
-[Source / Источник](https://huggingface.co/Comfy-Org/Qwen-Image_ComfyUI)
-
-| Download / Скачать | Destination / Путь |
-| --- | --- |
-| [qwen_2.5_vl_7b_fp8_scaled.safetensors](https://huggingface.co/Comfy-Org/Qwen-Image_ComfyUI/resolve/main/split_files/text_encoders/qwen_2.5_vl_7b_fp8_scaled.safetensors?download=true) | `models/text_encoders/Qwen/qwen_2.5_vl_7b_fp8_scaled.safetensors` |
-
-### VAE Qwen Edit 2511
-
-Select the existing Krea VAE; there is no need to download it again.
-
-[Source / Источник](https://huggingface.co/Comfy-Org/Krea-2)
-
-| Download / Скачать | Destination / Путь |
-| --- | --- |
-| [qwen_image_vae.safetensors](https://huggingface.co/Comfy-Org/Krea-2/resolve/main/vae/qwen_image_vae.safetensors?download=true) | `models/vae/Krea2/qwen_image_vae.safetensors` |
 
 ### Qwen 2.1 · INT8
 

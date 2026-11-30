@@ -5734,52 +5734,6 @@
       "bgcolor": "#355"
     },
     {
-      "id": 512,
-      "type": "SetLatentNoiseMask",
-      "title": "Техническая перерисовка по маске",
-      "pos": [
-        428.0,
-        2390.0
-      ],
-      "size": [
-        340,
-        220
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 512,
-      "mode": 0,
-      "inputs": [
-        {
-          "name": "samples",
-          "type": "LATENT",
-          "link": 567
-        },
-        {
-          "name": "mask",
-          "type": "MASK",
-          "link": 569
-        }
-      ],
-      "outputs": [
-        {
-          "name": "LATENT",
-          "type": "LATENT",
-          "links": [
-            557
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "SetLatentNoiseMask"
-      },
-      "widgets_values": [],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
       "id": 513,
       "type": "ImageCompositeMasked",
       "title": "Техническое сохранение области вне маски",
@@ -6018,44 +5972,6 @@
       "bgcolor": "#355"
     },
     {
-      "id": 518,
-      "type": "GetNode",
-      "title": "GetNode_EDIT_466_0",
-      "pos": [
-        428.0,
-        2390.0
-      ],
-      "size": [
-        210,
-        40
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 518,
-      "mode": 0,
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "LATENT",
-          "type": "LATENT",
-          "links": [
-            567
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "GetNode",
-        "previousName": "EDIT_466_0"
-      },
-      "widgets_values": [
-        "EDIT_466_0"
-      ],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
       "id": 519,
       "type": "SetNode",
       "title": "SetNode_EDITMASK_511_0",
@@ -6089,44 +6005,6 @@
       ],
       "properties": {
         "Node name for S&R": "SetNode",
-        "previousName": "EDITMASK_511_0"
-      },
-      "widgets_values": [
-        "EDITMASK_511_0"
-      ],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 520,
-      "type": "GetNode",
-      "title": "GetNode_EDITMASK_511_0",
-      "pos": [
-        428.0,
-        2390.0
-      ],
-      "size": [
-        210,
-        40
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 520,
-      "mode": 0,
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "MASK",
-          "type": "MASK",
-          "links": [
-            569
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "GetNode",
         "previousName": "EDITMASK_511_0"
       },
       "widgets_values": [
@@ -6211,84 +6089,6 @@
       },
       "widgets_values": [
         "EDITMASK_465_0"
-      ],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 523,
-      "type": "SetNode",
-      "title": "SetNode_EDITMASK_478_0",
-      "pos": [
-        428.0,
-        2390.0
-      ],
-      "size": [
-        210,
-        40
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 523,
-      "mode": 0,
-      "inputs": [
-        {
-          "name": "IMAGE",
-          "type": "IMAGE",
-          "link": 572
-        }
-      ],
-      "outputs": [
-        {
-          "name": "IMAGE",
-          "type": "IMAGE",
-          "links": []
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "SetNode",
-        "previousName": "EDITMASK_478_0"
-      },
-      "widgets_values": [
-        "EDITMASK_478_0"
-      ],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 524,
-      "type": "GetNode",
-      "title": "GetNode_EDITMASK_478_0",
-      "pos": [
-        800.0,
-        2390.0
-      ],
-      "size": [
-        210,
-        40
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 524,
-      "mode": 0,
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "IMAGE",
-          "type": "IMAGE",
-          "links": []
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "GetNode",
-        "previousName": "EDITMASK_478_0"
-      },
-      "widgets_values": [
-        "EDITMASK_478_0"
       ],
       "color": "#233",
       "bgcolor": "#355"
@@ -21108,44 +20908,6 @@
       "bgcolor": "#355"
     },
     {
-      "id": 689,
-      "type": "GetNode",
-      "title": "GetNode_EDITK_673_0",
-      "pos": [
-        428.0,
-        2768.0
-      ],
-      "size": [
-        210,
-        40
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 689,
-      "mode": 0,
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "STRING",
-          "type": "STRING",
-          "links": [
-            812
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "GetNode",
-        "previousName": "EDITK_673_0"
-      },
-      "widgets_values": [
-        "EDITK_673_0"
-      ],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
       "id": 690,
       "type": "GetNode",
       "title": "GetNode_GEN2_KREA_BASE",
@@ -22431,42 +22193,6 @@
       },
       "widgets_values": [
         "GEN1_VAE"
-      ],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 723,
-      "type": "GetNode",
-      "title": "GetNode_EDITMASK_478_0",
-      "pos": [
-        3906,
-        3094.0
-      ],
-      "size": [
-        210,
-        40
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 723,
-      "mode": 0,
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "IMAGE",
-          "type": "IMAGE",
-          "links": []
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "GetNode",
-        "previousName": "EDITMASK_478_0"
-      },
-      "widgets_values": [
-        "EDITMASK_478_0"
       ],
       "color": "#233",
       "bgcolor": "#355"
@@ -24343,642 +24069,6 @@
       "bgcolor": "#355"
     },
     {
-      "id": 466,
-      "type": "VAEEncode",
-      "title": "Техническое кодирование Qwen",
-      "pos": [
-        56,
-        2390.0
-      ],
-      "size": [
-        340,
-        220
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 466,
-      "mode": 0,
-      "inputs": [
-        {
-          "name": "pixels",
-          "type": "IMAGE",
-          "link": 497
-        },
-        {
-          "name": "vae",
-          "type": "VAE",
-          "link": 532
-        }
-      ],
-      "outputs": [
-        {
-          "name": "LATENT",
-          "type": "LATENT",
-          "links": [
-            536
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "VAEEncode"
-      },
-      "widgets_values": [],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 468,
-      "type": "VAEEncode",
-      "title": "Техническое кодирование Qwen",
-      "pos": [
-        56,
-        3464.0
-      ],
-      "size": [
-        340,
-        220
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 468,
-      "mode": 0,
-      "inputs": [
-        {
-          "name": "pixels",
-          "type": "IMAGE",
-          "link": 500
-        },
-        {
-          "name": "vae",
-          "type": "VAE",
-          "link": 535
-        }
-      ],
-      "outputs": [
-        {
-          "name": "LATENT",
-          "type": "LATENT",
-          "links": [
-            538
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "VAEEncode"
-      },
-      "widgets_values": [],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 469,
-      "type": "FluxKontextMultiReferenceLatentMethod",
-      "title": "Техническая привязка референсов",
-      "pos": [
-        428.0,
-        2768.0
-      ],
-      "size": [
-        340,
-        220
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 469,
-      "mode": 0,
-      "inputs": [
-        {
-          "name": "conditioning",
-          "type": "CONDITIONING",
-          "link": 502
-        },
-        {
-          "name": "reference_latents_method",
-          "type": "COMBO",
-          "link": null,
-          "widget": {
-            "name": "reference_latents_method"
-          }
-        }
-      ],
-      "outputs": [
-        {
-          "name": "CONDITIONING",
-          "type": "CONDITIONING",
-          "links": [
-            503
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "FluxKontextMultiReferenceLatentMethod"
-      },
-      "widgets_values": [
-        "index_timestep_zero"
-      ],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 470,
-      "type": "ReferenceLatent",
-      "title": "Технический референс 1",
-      "pos": [
-        428.0,
-        2768.0
-      ],
-      "size": [
-        340,
-        220
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 470,
-      "mode": 0,
-      "inputs": [
-        {
-          "name": "conditioning",
-          "type": "CONDITIONING",
-          "link": 503
-        },
-        {
-          "name": "latent",
-          "type": "LATENT",
-          "link": 537,
-          "shape": 7
-        }
-      ],
-      "outputs": [
-        {
-          "name": "CONDITIONING",
-          "type": "CONDITIONING",
-          "links": [
-            505
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "ReferenceLatent"
-      },
-      "widgets_values": [],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 471,
-      "type": "ReferenceLatent",
-      "title": "Технический референс 2",
-      "pos": [
-        428.0,
-        2768.0
-      ],
-      "size": [
-        340,
-        220
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 471,
-      "mode": 0,
-      "inputs": [
-        {
-          "name": "conditioning",
-          "type": "CONDITIONING",
-          "link": 505
-        },
-        {
-          "name": "latent",
-          "type": "LATENT",
-          "link": 539,
-          "shape": 7
-        }
-      ],
-      "outputs": [
-        {
-          "name": "CONDITIONING",
-          "type": "CONDITIONING",
-          "links": [
-            507,
-            512,
-            514
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "ReferenceLatent"
-      },
-      "widgets_values": [],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 472,
-      "type": "ReferenceLatent",
-      "title": "Технический референс 3",
-      "pos": [
-        428.0,
-        2768.0
-      ],
-      "size": [
-        340,
-        220
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 472,
-      "mode": 0,
-      "inputs": [
-        {
-          "name": "conditioning",
-          "type": "CONDITIONING",
-          "link": 507
-        },
-        {
-          "name": "latent",
-          "type": "LATENT",
-          "link": 540,
-          "shape": 7
-        }
-      ],
-      "outputs": [
-        {
-          "name": "CONDITIONING",
-          "type": "CONDITIONING",
-          "links": [
-            509
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "ReferenceLatent"
-      },
-      "widgets_values": [],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 473,
-      "type": "ReferenceLatent",
-      "title": "Технический референс 4",
-      "pos": [
-        428.0,
-        2768.0
-      ],
-      "size": [
-        340,
-        220
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 473,
-      "mode": 0,
-      "inputs": [
-        {
-          "name": "conditioning",
-          "type": "CONDITIONING",
-          "link": 509
-        },
-        {
-          "name": "latent",
-          "type": "LATENT",
-          "link": 541,
-          "shape": 7
-        }
-      ],
-      "outputs": [
-        {
-          "name": "CONDITIONING",
-          "type": "CONDITIONING",
-          "links": [
-            513
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "ReferenceLatent"
-      },
-      "widgets_values": [],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 475,
-      "type": "ComfySwitchNode",
-      "title": "Технический Double Ref",
-      "pos": [
-        428.0,
-        2768.0
-      ],
-      "size": [
-        340,
-        220
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 475,
-      "mode": 0,
-      "inputs": [
-        {
-          "name": "switch",
-          "type": "BOOLEAN",
-          "link": 511,
-          "widget": {
-            "name": "switch"
-          }
-        },
-        {
-          "name": "on_false",
-          "type": "CONDITIONING",
-          "link": 512
-        },
-        {
-          "name": "on_true",
-          "type": "CONDITIONING",
-          "link": 513
-        }
-      ],
-      "outputs": [
-        {
-          "name": "output",
-          "type": "CONDITIONING",
-          "links": [
-            546
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "ComfySwitchNode"
-      },
-      "widgets_values": [
-        false
-      ],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 476,
-      "type": "ConditioningZeroOut",
-      "title": "Технический ноль Qwen",
-      "pos": [
-        428.0,
-        2768.0
-      ],
-      "size": [
-        340,
-        220
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 476,
-      "mode": 0,
-      "inputs": [
-        {
-          "name": "conditioning",
-          "type": "CONDITIONING",
-          "link": 514
-        }
-      ],
-      "outputs": [
-        {
-          "name": "CONDITIONING",
-          "type": "CONDITIONING",
-          "links": [
-            548
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "ConditioningZeroOut"
-      },
-      "widgets_values": [],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 478,
-      "type": "VAEDecode",
-      "title": "Техническое декодирование Qwen",
-      "pos": [
-        428.0,
-        2390.0
-      ],
-      "size": [
-        340,
-        220
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 478,
-      "mode": 0,
-      "inputs": [
-        {
-          "name": "samples",
-          "type": "LATENT",
-          "link": 520
-        },
-        {
-          "name": "vae",
-          "type": "VAE",
-          "link": 550
-        }
-      ],
-      "outputs": [
-        {
-          "name": "IMAGE",
-          "type": "IMAGE",
-          "links": [
-            572
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "VAEDecode"
-      },
-      "widgets_values": [],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 482,
-      "type": "SetNode",
-      "title": "SetNode_EDIT_461_0",
-      "pos": [
-        428.0,
-        3006.0
-      ],
-      "size": [
-        210,
-        40
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 482,
-      "mode": 0,
-      "inputs": [
-        {
-          "name": "MODEL",
-          "type": "MODEL",
-          "link": 525
-        }
-      ],
-      "outputs": [
-        {
-          "name": "MODEL",
-          "type": "MODEL",
-          "links": []
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "SetNode",
-        "previousName": "EDIT_461_0"
-      },
-      "widgets_values": [
-        "EDIT_461_0"
-      ],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 483,
-      "type": "GetNode",
-      "title": "GetNode_EDIT_461_0",
-      "pos": [
-        800.0,
-        2052.0
-      ],
-      "size": [
-        210,
-        40
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 483,
-      "mode": 0,
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "MODEL",
-          "type": "MODEL",
-          "links": [
-            526
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "GetNode",
-        "previousName": "EDIT_461_0"
-      },
-      "widgets_values": [
-        "EDIT_461_0"
-      ],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 484,
-      "type": "SetNode",
-      "title": "SetNode_EDIT_461_1",
-      "pos": [
-        428.0,
-        3006.0
-      ],
-      "size": [
-        210,
-        40
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 484,
-      "mode": 0,
-      "inputs": [
-        {
-          "name": "CLIP",
-          "type": "CLIP",
-          "link": 527
-        }
-      ],
-      "outputs": [
-        {
-          "name": "CLIP",
-          "type": "CLIP",
-          "links": []
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "SetNode",
-        "previousName": "EDIT_461_1"
-      },
-      "widgets_values": [
-        "EDIT_461_1"
-      ],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 485,
-      "type": "GetNode",
-      "title": "GetNode_EDIT_461_1",
-      "pos": [
-        428.0,
-        2768.0
-      ],
-      "size": [
-        210,
-        40
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 485,
-      "mode": 0,
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "CLIP",
-          "type": "CLIP",
-          "links": [
-            528
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "GetNode",
-        "previousName": "EDIT_461_1"
-      },
-      "widgets_values": [
-        "EDIT_461_1"
-      ],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
       "id": 486,
       "type": "SetNode",
       "title": "SetNode_EDIT_456_0",
@@ -25052,86 +24142,6 @@
       },
       "widgets_values": [
         "EDIT_456_0"
-      ],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 488,
-      "type": "SetNode",
-      "title": "SetNode_EDIT_460_0",
-      "pos": [
-        800.0,
-        2768.0
-      ],
-      "size": [
-        210,
-        40
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 488,
-      "mode": 0,
-      "inputs": [
-        {
-          "name": "VAE",
-          "type": "VAE",
-          "link": 531
-        }
-      ],
-      "outputs": [
-        {
-          "name": "VAE",
-          "type": "VAE",
-          "links": []
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "SetNode",
-        "previousName": "EDIT_460_0"
-      },
-      "widgets_values": [
-        "EDIT_460_0"
-      ],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 489,
-      "type": "GetNode",
-      "title": "GetNode_EDIT_460_0",
-      "pos": [
-        56,
-        2390.0
-      ],
-      "size": [
-        210,
-        40
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 489,
-      "mode": 0,
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "VAE",
-          "type": "VAE",
-          "links": [
-            532
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "GetNode",
-        "previousName": "EDIT_460_0"
-      },
-      "widgets_values": [
-        "EDIT_460_0"
       ],
       "color": "#233",
       "bgcolor": "#355"
@@ -25217,360 +24227,6 @@
       "bgcolor": "#355"
     },
     {
-      "id": 492,
-      "type": "GetNode",
-      "title": "GetNode_EDIT_460_0",
-      "pos": [
-        56,
-        3464.0
-      ],
-      "size": [
-        210,
-        40
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 492,
-      "mode": 0,
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "VAE",
-          "type": "VAE",
-          "links": [
-            535
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "GetNode",
-        "previousName": "EDIT_460_0"
-      },
-      "widgets_values": [
-        "EDIT_460_0"
-      ],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 493,
-      "type": "SetNode",
-      "title": "SetNode_EDIT_466_0",
-      "pos": [
-        56,
-        2390.0
-      ],
-      "size": [
-        210,
-        40
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 493,
-      "mode": 0,
-      "inputs": [
-        {
-          "name": "LATENT",
-          "type": "LATENT",
-          "link": 536
-        }
-      ],
-      "outputs": [
-        {
-          "name": "LATENT",
-          "type": "LATENT",
-          "links": []
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "SetNode",
-        "previousName": "EDIT_466_0"
-      },
-      "widgets_values": [
-        "EDIT_466_0"
-      ],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 494,
-      "type": "GetNode",
-      "title": "GetNode_EDIT_466_0",
-      "pos": [
-        428.0,
-        2768.0
-      ],
-      "size": [
-        210,
-        40
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 494,
-      "mode": 0,
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "LATENT",
-          "type": "LATENT",
-          "links": [
-            537
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "GetNode",
-        "previousName": "EDIT_466_0"
-      },
-      "widgets_values": [
-        "EDIT_466_0"
-      ],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 495,
-      "type": "SetNode",
-      "title": "SetNode_EDIT_468_0",
-      "pos": [
-        56,
-        3464.0
-      ],
-      "size": [
-        210,
-        40
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 495,
-      "mode": 0,
-      "inputs": [
-        {
-          "name": "LATENT",
-          "type": "LATENT",
-          "link": 538
-        }
-      ],
-      "outputs": [
-        {
-          "name": "LATENT",
-          "type": "LATENT",
-          "links": []
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "SetNode",
-        "previousName": "EDIT_468_0"
-      },
-      "widgets_values": [
-        "EDIT_468_0"
-      ],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 496,
-      "type": "GetNode",
-      "title": "GetNode_EDIT_468_0",
-      "pos": [
-        428.0,
-        2768.0
-      ],
-      "size": [
-        210,
-        40
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 496,
-      "mode": 0,
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "LATENT",
-          "type": "LATENT",
-          "links": [
-            539
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "GetNode",
-        "previousName": "EDIT_468_0"
-      },
-      "widgets_values": [
-        "EDIT_468_0"
-      ],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 497,
-      "type": "GetNode",
-      "title": "GetNode_EDIT_466_0",
-      "pos": [
-        428.0,
-        2768.0
-      ],
-      "size": [
-        210,
-        40
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 497,
-      "mode": 0,
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "LATENT",
-          "type": "LATENT",
-          "links": [
-            540
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "GetNode",
-        "previousName": "EDIT_466_0"
-      },
-      "widgets_values": [
-        "EDIT_466_0"
-      ],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 498,
-      "type": "GetNode",
-      "title": "GetNode_EDIT_468_0",
-      "pos": [
-        428.0,
-        2768.0
-      ],
-      "size": [
-        210,
-        40
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 498,
-      "mode": 0,
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "LATENT",
-          "type": "LATENT",
-          "links": [
-            541
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "GetNode",
-        "previousName": "EDIT_468_0"
-      },
-      "widgets_values": [
-        "EDIT_468_0"
-      ],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 499,
-      "type": "SetNode",
-      "title": "SetNode_EDIT_462_0",
-      "pos": [
-        800.0,
-        2052.0
-      ],
-      "size": [
-        210,
-        40
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 499,
-      "mode": 0,
-      "inputs": [
-        {
-          "name": "MODEL",
-          "type": "MODEL",
-          "link": 542
-        }
-      ],
-      "outputs": [
-        {
-          "name": "MODEL",
-          "type": "MODEL",
-          "links": []
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "SetNode",
-        "previousName": "EDIT_462_0"
-      },
-      "widgets_values": [
-        "EDIT_462_0"
-      ],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 500,
-      "type": "GetNode",
-      "title": "GetNode_EDIT_462_0",
-      "pos": [
-        428.0,
-        2390.0
-      ],
-      "size": [
-        210,
-        40
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 500,
-      "mode": 0,
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "MODEL",
-          "type": "MODEL",
-          "links": [
-            543
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "GetNode",
-        "previousName": "EDIT_462_0"
-      },
-      "widgets_values": [
-        "EDIT_462_0"
-      ],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
       "id": 501,
       "type": "SetNode",
       "title": "SetNode_EDIT_464_0",
@@ -25608,242 +24264,6 @@
       },
       "widgets_values": [
         "EDIT_464_0"
-      ],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 502,
-      "type": "GetNode",
-      "title": "GetNode_EDIT_464_0",
-      "pos": [
-        428.0,
-        2390.0
-      ],
-      "size": [
-        210,
-        40
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 502,
-      "mode": 0,
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "INT",
-          "type": "INT",
-          "links": [
-            545
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "GetNode",
-        "previousName": "EDIT_464_0"
-      },
-      "widgets_values": [
-        "EDIT_464_0"
-      ],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 503,
-      "type": "SetNode",
-      "title": "SetNode_EDIT_475_0",
-      "pos": [
-        428.0,
-        2768.0
-      ],
-      "size": [
-        210,
-        40
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 503,
-      "mode": 0,
-      "inputs": [
-        {
-          "name": "CONDITIONING",
-          "type": "CONDITIONING",
-          "link": 546
-        }
-      ],
-      "outputs": [
-        {
-          "name": "CONDITIONING",
-          "type": "CONDITIONING",
-          "links": []
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "SetNode",
-        "previousName": "EDIT_475_0"
-      },
-      "widgets_values": [
-        "EDIT_475_0"
-      ],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 504,
-      "type": "GetNode",
-      "title": "GetNode_EDIT_475_0",
-      "pos": [
-        428.0,
-        2390.0
-      ],
-      "size": [
-        210,
-        40
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 504,
-      "mode": 0,
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "CONDITIONING",
-          "type": "CONDITIONING",
-          "links": [
-            547
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "GetNode",
-        "previousName": "EDIT_475_0"
-      },
-      "widgets_values": [
-        "EDIT_475_0"
-      ],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 505,
-      "type": "SetNode",
-      "title": "SetNode_EDIT_476_0",
-      "pos": [
-        428.0,
-        2768.0
-      ],
-      "size": [
-        210,
-        40
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 505,
-      "mode": 0,
-      "inputs": [
-        {
-          "name": "CONDITIONING",
-          "type": "CONDITIONING",
-          "link": 548
-        }
-      ],
-      "outputs": [
-        {
-          "name": "CONDITIONING",
-          "type": "CONDITIONING",
-          "links": []
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "SetNode",
-        "previousName": "EDIT_476_0"
-      },
-      "widgets_values": [
-        "EDIT_476_0"
-      ],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 506,
-      "type": "GetNode",
-      "title": "GetNode_EDIT_476_0",
-      "pos": [
-        428.0,
-        2390.0
-      ],
-      "size": [
-        210,
-        40
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 506,
-      "mode": 0,
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "CONDITIONING",
-          "type": "CONDITIONING",
-          "links": [
-            549
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "GetNode",
-        "previousName": "EDIT_476_0"
-      },
-      "widgets_values": [
-        "EDIT_476_0"
-      ],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 507,
-      "type": "GetNode",
-      "title": "GetNode_EDIT_460_0",
-      "pos": [
-        428.0,
-        2390.0
-      ],
-      "size": [
-        210,
-        40
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 507,
-      "mode": 0,
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "VAE",
-          "type": "VAE",
-          "links": [
-            550
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "GetNode",
-        "previousName": "EDIT_460_0"
-      },
-      "widgets_values": [
-        "EDIT_460_0"
       ],
       "color": "#233",
       "bgcolor": "#355"
@@ -39538,7 +37958,6 @@
           "links": [
             1566,
             1592,
-            1622,
             1654
           ]
         }
@@ -41327,1143 +39746,6 @@
       "bgcolor": "#355"
     },
     {
-      "id": 1357,
-      "type": "TextEncodeQwenImageEditPlus",
-      "title": "Позитивное кодирование",
-      "pos": [
-        2552,
-        5182.0
-      ],
-      "size": [
-        210,
-        30
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 1357,
-      "mode": 0,
-      "inputs": [
-        {
-          "name": "clip",
-          "type": "CLIP",
-          "link": 1603
-        },
-        {
-          "name": "vae",
-          "type": "VAE",
-          "link": 1605
-        },
-        {
-          "name": "image1",
-          "type": "IMAGE",
-          "link": 1607
-        },
-        {
-          "name": "prompt",
-          "type": "STRING",
-          "link": 1644,
-          "widget": {
-            "name": "prompt"
-          }
-        }
-      ],
-      "outputs": [
-        {
-          "name": "CONDITIONING",
-          "type": "CONDITIONING",
-          "links": [
-            1617
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "TextEncodeQwenImageEditPlus"
-      },
-      "widgets_values": [
-        "Extend the photograph into the new canvas area. Continue the same visible scene naturally, with consistent perspective, geometry, materials, textures and lighting. The new area is a continuation of the photograph, without a border, inset picture, duplicate scene or stretched edge pixels."
-      ],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 1358,
-      "type": "TextEncodeQwenImageEditPlus",
-      "title": "Негативное кодирование",
-      "pos": [
-        2552,
-        5182.0
-      ],
-      "size": [
-        210,
-        30
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 1358,
-      "mode": 0,
-      "inputs": [
-        {
-          "name": "clip",
-          "type": "CLIP",
-          "link": 1609
-        },
-        {
-          "name": "vae",
-          "type": "VAE",
-          "link": 1610
-        },
-        {
-          "name": "image1",
-          "type": "IMAGE",
-          "link": 1611
-        },
-        {
-          "name": "prompt",
-          "type": "STRING",
-          "link": 1612,
-          "widget": {
-            "name": "prompt"
-          }
-        }
-      ],
-      "outputs": [
-        {
-          "name": "CONDITIONING",
-          "type": "CONDITIONING",
-          "links": [
-            1618
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "TextEncodeQwenImageEditPlus"
-      },
-      "widgets_values": [
-        ""
-      ],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 1359,
-      "type": "SetNode",
-      "title": "Set LP_q2511_9_1",
-      "pos": [
-        2552,
-        4812.0
-      ],
-      "size": [
-        210,
-        30
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 1359,
-      "mode": 0,
-      "inputs": [
-        {
-          "name": "CLIP",
-          "type": "CLIP",
-          "link": 1602
-        }
-      ],
-      "outputs": [
-        {
-          "name": "CLIP",
-          "type": "CLIP",
-          "links": []
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "SetNode",
-        "previousName": "LP_q2511_9_1"
-      },
-      "widgets_values": [
-        "LP_q2511_9_1"
-      ],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 1360,
-      "type": "GetNode",
-      "title": "Get LP_q2511_9_1",
-      "pos": [
-        2552,
-        4812.0
-      ],
-      "size": [
-        210,
-        30
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 1360,
-      "mode": 0,
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "CLIP",
-          "type": "CLIP",
-          "links": [
-            1603
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "GetNode",
-        "previousName": "LP_q2511_9_1"
-      },
-      "widgets_values": [
-        "LP_q2511_9_1"
-      ],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 1361,
-      "type": "SetNode",
-      "title": "Set LP_q2511_8_0",
-      "pos": [
-        800.0,
-        2768.0
-      ],
-      "size": [
-        210,
-        30
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 1361,
-      "mode": 0,
-      "inputs": [
-        {
-          "name": "VAE",
-          "type": "VAE",
-          "link": 1604
-        }
-      ],
-      "outputs": [
-        {
-          "name": "VAE",
-          "type": "VAE",
-          "links": []
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "SetNode",
-        "previousName": "LP_q2511_8_0"
-      },
-      "widgets_values": [
-        "LP_q2511_8_0"
-      ],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 1362,
-      "type": "GetNode",
-      "title": "Get LP_q2511_8_0",
-      "pos": [
-        2552,
-        4812.0
-      ],
-      "size": [
-        210,
-        30
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 1362,
-      "mode": 0,
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "VAE",
-          "type": "VAE",
-          "links": [
-            1605
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "GetNode",
-        "previousName": "LP_q2511_8_0"
-      },
-      "widgets_values": [
-        "LP_q2511_8_0"
-      ],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 1363,
-      "type": "SetNode",
-      "title": "Set LP_q2511_3_0",
-      "pos": [
-        4402,
-        5150.0
-      ],
-      "size": [
-        210,
-        30
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 1363,
-      "mode": 0,
-      "inputs": [
-        {
-          "name": "IMAGE",
-          "type": "IMAGE",
-          "link": 1606
-        }
-      ],
-      "outputs": [
-        {
-          "name": "IMAGE",
-          "type": "IMAGE",
-          "links": []
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "SetNode",
-        "previousName": "LP_q2511_3_0"
-      },
-      "widgets_values": [
-        "LP_q2511_3_0"
-      ],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 1364,
-      "type": "GetNode",
-      "title": "Get LP_q2511_3_0",
-      "pos": [
-        2552,
-        4812.0
-      ],
-      "size": [
-        210,
-        30
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 1364,
-      "mode": 0,
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "IMAGE",
-          "type": "IMAGE",
-          "links": [
-            1607
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "GetNode",
-        "previousName": "LP_q2511_3_0"
-      },
-      "widgets_values": [
-        "LP_q2511_3_0"
-      ],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 1365,
-      "type": "GetNode",
-      "title": "Get LP_q2511_9_1",
-      "pos": [
-        2552,
-        4812.0
-      ],
-      "size": [
-        210,
-        30
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 1365,
-      "mode": 0,
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "CLIP",
-          "type": "CLIP",
-          "links": [
-            1609
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "GetNode",
-        "previousName": "LP_q2511_9_1"
-      },
-      "widgets_values": [
-        "LP_q2511_9_1"
-      ],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 1366,
-      "type": "GetNode",
-      "title": "Get LP_q2511_8_0",
-      "pos": [
-        2552,
-        4812.0
-      ],
-      "size": [
-        210,
-        30
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 1366,
-      "mode": 0,
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "VAE",
-          "type": "VAE",
-          "links": [
-            1610
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "GetNode",
-        "previousName": "LP_q2511_8_0"
-      },
-      "widgets_values": [
-        "LP_q2511_8_0"
-      ],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 1367,
-      "type": "GetNode",
-      "title": "Get LP_q2511_3_0",
-      "pos": [
-        2552,
-        4812.0
-      ],
-      "size": [
-        210,
-        30
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 1367,
-      "mode": 0,
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "IMAGE",
-          "type": "IMAGE",
-          "links": [
-            1611
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "GetNode",
-        "previousName": "LP_q2511_3_0"
-      },
-      "widgets_values": [
-        "LP_q2511_3_0"
-      ],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 1368,
-      "type": "ModelSamplingAuraFlow",
-      "title": "Сдвиг Qwen2511",
-      "pos": [
-        2552,
-        5182.0
-      ],
-      "size": [
-        210,
-        30
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 1368,
-      "mode": 0,
-      "inputs": [
-        {
-          "name": "model",
-          "type": "MODEL",
-          "link": 1613
-        }
-      ],
-      "outputs": [
-        {
-          "name": "MODEL",
-          "type": "MODEL",
-          "links": [
-            1614
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "ModelSamplingAuraFlow"
-      },
-      "widgets_values": [
-        3
-      ],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 1369,
-      "type": "CFGNorm",
-      "title": "CFG Norm",
-      "pos": [
-        2552,
-        5182.0
-      ],
-      "size": [
-        210,
-        30
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 1369,
-      "mode": 0,
-      "inputs": [
-        {
-          "name": "model",
-          "type": "MODEL",
-          "link": 1614
-        }
-      ],
-      "outputs": [
-        {
-          "name": "MODEL",
-          "type": "MODEL",
-          "links": [
-            1615
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "CFGNorm"
-      },
-      "widgets_values": [
-        1
-      ],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 1370,
-      "type": "SetNode",
-      "title": "Set LP_q2511_24_0",
-      "pos": [
-        2552,
-        4812.0
-      ],
-      "size": [
-        210,
-        30
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 1370,
-      "mode": 0,
-      "inputs": [
-        {
-          "name": "MODEL",
-          "type": "MODEL",
-          "link": 1615
-        }
-      ],
-      "outputs": [
-        {
-          "name": "MODEL",
-          "type": "MODEL",
-          "links": []
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "SetNode",
-        "previousName": "LP_q2511_24_0"
-      },
-      "widgets_values": [
-        "LP_q2511_24_0"
-      ],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 1371,
-      "type": "GetNode",
-      "title": "Get LP_q2511_24_0",
-      "pos": [
-        2552,
-        5182.0
-      ],
-      "size": [
-        210,
-        30
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 1371,
-      "mode": 0,
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "MODEL",
-          "type": "MODEL",
-          "links": [
-            1616
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "GetNode",
-        "previousName": "LP_q2511_24_0"
-      },
-      "widgets_values": [
-        "LP_q2511_24_0"
-      ],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 1372,
-      "type": "LanPaint_ImageEncode",
-      "title": "Техническое кодирование",
-      "pos": [
-        2552,
-        5182.0
-      ],
-      "size": [
-        210,
-        30
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 1372,
-      "mode": 0,
-      "inputs": [
-        {
-          "name": "image",
-          "type": "IMAGE",
-          "link": 1620
-        },
-        {
-          "name": "vae",
-          "type": "VAE",
-          "link": 1621
-        },
-        {
-          "name": "mask",
-          "type": "MASK",
-          "link": 1623
-        }
-      ],
-      "outputs": [
-        {
-          "name": "LATENT",
-          "type": "LATENT",
-          "links": [
-            1624
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "LanPaint_ImageEncode"
-      },
-      "widgets_values": [],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 1373,
-      "type": "GetNode",
-      "title": "Get LP_q2511_3_0",
-      "pos": [
-        2552,
-        4812.0
-      ],
-      "size": [
-        210,
-        30
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 1373,
-      "mode": 0,
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "IMAGE",
-          "type": "IMAGE",
-          "links": [
-            1620
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "GetNode",
-        "previousName": "LP_q2511_3_0"
-      },
-      "widgets_values": [
-        "LP_q2511_3_0"
-      ],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 1374,
-      "type": "GetNode",
-      "title": "Get LP_q2511_8_0",
-      "pos": [
-        2552,
-        4812.0
-      ],
-      "size": [
-        210,
-        30
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 1374,
-      "mode": 0,
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "VAE",
-          "type": "VAE",
-          "links": [
-            1621
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "GetNode",
-        "previousName": "LP_q2511_8_0"
-      },
-      "widgets_values": [
-        "LP_q2511_8_0"
-      ],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 1375,
-      "type": "SetNode",
-      "title": "Set LP_q2511_4_0",
-      "pos": [
-        2552,
-        4812.0
-      ],
-      "size": [
-        210,
-        30
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 1375,
-      "mode": 0,
-      "inputs": [
-        {
-          "name": "MASK",
-          "type": "MASK",
-          "link": 1622
-        }
-      ],
-      "outputs": [
-        {
-          "name": "MASK",
-          "type": "MASK",
-          "links": []
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "SetNode",
-        "previousName": "LP_q2511_4_0"
-      },
-      "widgets_values": [
-        "LP_q2511_4_0"
-      ],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 1376,
-      "type": "GetNode",
-      "title": "Get LP_q2511_4_0",
-      "pos": [
-        2552,
-        4812.0
-      ],
-      "size": [
-        210,
-        30
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 1376,
-      "mode": 0,
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "MASK",
-          "type": "MASK",
-          "links": [
-            1623
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "GetNode",
-        "previousName": "LP_q2511_4_0"
-      },
-      "widgets_values": [
-        "LP_q2511_4_0"
-      ],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 1377,
-      "type": "LanPaint_ImageDecode",
-      "title": "Техническое декодирование и граница",
-      "pos": [
-        2552,
-        5182.0
-      ],
-      "size": [
-        210,
-        30
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 1377,
-      "mode": 0,
-      "inputs": [
-        {
-          "name": "samples",
-          "type": "LATENT",
-          "link": 1626
-        },
-        {
-          "name": "vae",
-          "type": "VAE",
-          "link": 1627
-        },
-        {
-          "name": "image",
-          "type": "IMAGE",
-          "link": 1628
-        },
-        {
-          "name": "mask",
-          "type": "MASK",
-          "link": 1629
-        }
-      ],
-      "outputs": [
-        {
-          "name": "IMAGE",
-          "type": "IMAGE",
-          "links": [
-            1650
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "LanPaint_ImageDecode"
-      },
-      "widgets_values": [
-        9
-      ],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 1378,
-      "type": "SetNode",
-      "title": "Set LP_q2511_26_0",
-      "pos": [
-        2552,
-        5182.0
-      ],
-      "size": [
-        210,
-        30
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 1378,
-      "mode": 0,
-      "inputs": [
-        {
-          "name": "LATENT",
-          "type": "LATENT",
-          "link": 1625
-        }
-      ],
-      "outputs": [
-        {
-          "name": "LATENT",
-          "type": "LATENT",
-          "links": []
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "SetNode",
-        "previousName": "LP_q2511_26_0"
-      },
-      "widgets_values": [
-        "LP_q2511_26_0"
-      ],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 1379,
-      "type": "GetNode",
-      "title": "Get LP_q2511_26_0",
-      "pos": [
-        2552,
-        4812.0
-      ],
-      "size": [
-        210,
-        30
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 1379,
-      "mode": 0,
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "LATENT",
-          "type": "LATENT",
-          "links": [
-            1626
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "GetNode",
-        "previousName": "LP_q2511_26_0"
-      },
-      "widgets_values": [
-        "LP_q2511_26_0"
-      ],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 1380,
-      "type": "GetNode",
-      "title": "Get LP_q2511_8_0",
-      "pos": [
-        2552,
-        4812.0
-      ],
-      "size": [
-        210,
-        30
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 1380,
-      "mode": 0,
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "VAE",
-          "type": "VAE",
-          "links": [
-            1627
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "GetNode",
-        "previousName": "LP_q2511_8_0"
-      },
-      "widgets_values": [
-        "LP_q2511_8_0"
-      ],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 1381,
-      "type": "GetNode",
-      "title": "Get LP_q2511_3_0",
-      "pos": [
-        2552,
-        4812.0
-      ],
-      "size": [
-        210,
-        30
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 1381,
-      "mode": 0,
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "IMAGE",
-          "type": "IMAGE",
-          "links": [
-            1628
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "GetNode",
-        "previousName": "LP_q2511_3_0"
-      },
-      "widgets_values": [
-        "LP_q2511_3_0"
-      ],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 1382,
-      "type": "GetNode",
-      "title": "Get LP_q2511_4_0",
-      "pos": [
-        2552,
-        4812.0
-      ],
-      "size": [
-        210,
-        30
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 1382,
-      "mode": 0,
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "MASK",
-          "type": "MASK",
-          "links": [
-            1629
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "GetNode",
-        "previousName": "LP_q2511_4_0"
-      },
-      "widgets_values": [
-        "LP_q2511_4_0"
-      ],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 1383,
-      "type": "GetNode",
-      "title": "Get LP_q2511_3_0",
-      "pos": [
-        2552,
-        4812.0
-      ],
-      "size": [
-        210,
-        30
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 1383,
-      "mode": 0,
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "IMAGE",
-          "type": "IMAGE",
-          "links": []
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "GetNode",
-        "previousName": "LP_q2511_3_0"
-      },
-      "widgets_values": [
-        "LP_q2511_3_0"
-      ],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
       "id": 1387,
       "type": "easy anythingIndexSwitch",
       "title": "Выбор результата LanPaint",
@@ -42499,11 +39781,6 @@
           "name": "value1",
           "type": "IMAGE",
           "link": 1649
-        },
-        {
-          "name": "value2",
-          "type": "IMAGE",
-          "link": 1651
         }
       ],
       "outputs": [
@@ -42803,82 +40080,6 @@
       "bgcolor": "#355"
     },
     {
-      "id": 1399,
-      "type": "GetNode",
-      "title": "Get LP_UNIVERSAL_933_0",
-      "pos": [
-        2564,
-        5216.0
-      ],
-      "size": [
-        210,
-        30
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 1399,
-      "mode": 0,
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "STRING",
-          "type": "STRING",
-          "links": [
-            1644
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "GetNode",
-        "previousName": "LP_UNIVERSAL_933_0"
-      },
-      "widgets_values": [
-        "LP_UNIVERSAL_933_0"
-      ],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 1400,
-      "type": "GetNode",
-      "title": "Get LP_UNIVERSAL_912_0",
-      "pos": [
-        2552,
-        5182.0
-      ],
-      "size": [
-        210,
-        30
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 1400,
-      "mode": 0,
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "INT",
-          "type": "INT",
-          "links": [
-            1645
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "GetNode",
-        "previousName": "LP_UNIVERSAL_912_0"
-      },
-      "widgets_values": [
-        "LP_UNIVERSAL_912_0"
-      ],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
       "id": 1401,
       "type": "SetNode",
       "title": "Set LP_UNIVERSAL_1321_0",
@@ -43034,86 +40235,6 @@
       },
       "widgets_values": [
         "LP_UNIVERSAL_1347_0"
-      ],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 1405,
-      "type": "SetNode",
-      "title": "Set LP_UNIVERSAL_1377_0",
-      "pos": [
-        2564,
-        5216.0
-      ],
-      "size": [
-        210,
-        30
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 1405,
-      "mode": 0,
-      "inputs": [
-        {
-          "name": "IMAGE",
-          "type": "IMAGE",
-          "link": 1650
-        }
-      ],
-      "outputs": [
-        {
-          "name": "IMAGE",
-          "type": "IMAGE",
-          "links": []
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "SetNode",
-        "previousName": "LP_UNIVERSAL_1377_0"
-      },
-      "widgets_values": [
-        "LP_UNIVERSAL_1377_0"
-      ],
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 1406,
-      "type": "GetNode",
-      "title": "Get LP_UNIVERSAL_1377_0",
-      "pos": [
-        6614,
-        4886.0
-      ],
-      "size": [
-        210,
-        30
-      ],
-      "flags": {
-        "pinned": true,
-        "collapsed": true
-      },
-      "order": 1406,
-      "mode": 0,
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "IMAGE",
-          "type": "IMAGE",
-          "links": [
-            1651
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "GetNode",
-        "previousName": "LP_UNIVERSAL_1377_0"
-      },
-      "widgets_values": [
-        "LP_UNIVERSAL_1377_0"
       ],
       "color": "#233",
       "bgcolor": "#355"
@@ -54309,396 +51430,6 @@
       "bgcolor": "#353"
     },
     {
-      "id": 458,
-      "type": "UNETLoader",
-      "title": "⚙️ Qwen Edit 2511",
-      "pos": [
-        416.0,
-        2018.0
-      ],
-      "size": [
-        340,
-        100
-      ],
-      "flags": {
-        "pinned": true
-      },
-      "order": 458,
-      "mode": 0,
-      "inputs": [
-        {
-          "name": "unet_name",
-          "type": "COMBO",
-          "link": null,
-          "widget": {
-            "name": "unet_name"
-          }
-        },
-        {
-          "name": "weight_dtype",
-          "type": "COMBO",
-          "link": null,
-          "widget": {
-            "name": "weight_dtype"
-          }
-        }
-      ],
-      "outputs": [
-        {
-          "name": "MODEL",
-          "type": "MODEL",
-          "links": [
-            492,
-            1600
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "UNETLoader",
-        "nd_ui_src": {
-          "uid": "src_edit_model",
-          "tag": "edit-model"
-        }
-      },
-      "widgets_values": [
-        "Qwen\\qwen_image_edit_2511_fp8mixed.safetensors",
-        "default"
-      ],
-      "color": "#232",
-      "bgcolor": "#353"
-    },
-    {
-      "id": 459,
-      "type": "CLIPLoader",
-      "title": "⚙️ Энкодер Qwen",
-      "pos": [
-        44,
-        2734.0
-      ],
-      "size": [
-        340,
-        120
-      ],
-      "flags": {
-        "pinned": true
-      },
-      "order": 459,
-      "mode": 0,
-      "inputs": [
-        {
-          "name": "clip_name",
-          "type": "COMBO",
-          "link": null,
-          "widget": {
-            "name": "clip_name"
-          }
-        },
-        {
-          "name": "type",
-          "type": "COMBO",
-          "link": null,
-          "widget": {
-            "name": "type"
-          }
-        },
-        {
-          "name": "device",
-          "type": "COMBO",
-          "link": null,
-          "widget": {
-            "name": "device"
-          },
-          "shape": 7
-        }
-      ],
-      "outputs": [
-        {
-          "name": "CLIP",
-          "type": "CLIP",
-          "links": [
-            493,
-            1601
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "CLIPLoader",
-        "nd_ui_src": {
-          "uid": "src_edit_clip",
-          "tag": "edit-clip"
-        }
-      },
-      "widgets_values": [
-        "Qwen\\qwen_2.5_vl_7b_fp8_scaled.safetensors",
-        "qwen_image",
-        "default"
-      ],
-      "color": "#232",
-      "bgcolor": "#353"
-    },
-    {
-      "id": 460,
-      "type": "VAELoader",
-      "title": "⚙️ VAE Qwen",
-      "pos": [
-        788.0,
-        2734.0
-      ],
-      "size": [
-        340,
-        90
-      ],
-      "flags": {
-        "pinned": true
-      },
-      "order": 460,
-      "mode": 0,
-      "inputs": [
-        {
-          "name": "vae_name",
-          "type": "COMBO",
-          "link": null,
-          "widget": {
-            "name": "vae_name"
-          }
-        }
-      ],
-      "outputs": [
-        {
-          "name": "VAE",
-          "type": "VAE",
-          "links": [
-            531,
-            1604
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "VAELoader",
-        "nd_ui_src": {
-          "uid": "src_edit_vae",
-          "tag": "edit-vae"
-        }
-      },
-      "widgets_values": [
-        "Qwen\\qwen_image_vae.safetensors"
-      ],
-      "color": "#232",
-      "bgcolor": "#353"
-    },
-    {
-      "id": 461,
-      "type": "Power Lora Loader (rgthree)",
-      "title": "🧩 LoRA редактора · необязательно",
-      "pos": [
-        416.0,
-        2972.0
-      ],
-      "size": [
-        340,
-        420
-      ],
-      "flags": {
-        "pinned": true
-      },
-      "order": 461,
-      "mode": 0,
-      "inputs": [
-        {
-          "name": "model",
-          "type": "MODEL",
-          "link": 492,
-          "shape": 7
-        },
-        {
-          "name": "clip",
-          "type": "CLIP",
-          "link": 493,
-          "shape": 7
-        }
-      ],
-      "outputs": [
-        {
-          "name": "MODEL",
-          "type": "MODEL",
-          "links": [
-            525
-          ]
-        },
-        {
-          "name": "CLIP",
-          "type": "CLIP",
-          "links": [
-            527
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "Power Lora Loader (rgthree)",
-        "nd_ui_src": {
-          "uid": "src_edit_lora",
-          "tag": "edit-lora"
-        },
-        "nd_ui_constant_loras": 0,
-        "nd_ui_user_lora_count": 5,
-        "nd_ui_user_lora_ids": [
-          "user_1",
-          "user_2",
-          "user_3",
-          "user_4",
-          "user_5"
-        ]
-      },
-      "widgets_values": [
-        {},
-        {
-          "type": "PowerLoraLoaderHeaderWidget"
-        },
-        {
-          "on": false,
-          "lora": "None",
-          "strength": 1,
-          "strengthTwo": null
-        },
-        {
-          "on": false,
-          "lora": "None",
-          "strength": 1,
-          "strengthTwo": null
-        },
-        {
-          "on": false,
-          "lora": "None",
-          "strength": 1,
-          "strengthTwo": null
-        },
-        {
-          "on": false,
-          "lora": "None",
-          "strength": 1,
-          "strengthTwo": null
-        },
-        {
-          "on": false,
-          "lora": "None",
-          "strength": 1,
-          "strengthTwo": null
-        },
-        {},
-        ""
-      ],
-      "color": "#323",
-      "bgcolor": "#535"
-    },
-    {
-      "id": 462,
-      "type": "ModelSamplingAuraFlow",
-      "title": "⚙️ Qwen · Shift",
-      "pos": [
-        788.0,
-        2018.0
-      ],
-      "size": [
-        340,
-        90
-      ],
-      "flags": {
-        "pinned": true
-      },
-      "order": 462,
-      "mode": 0,
-      "inputs": [
-        {
-          "name": "model",
-          "type": "MODEL",
-          "link": 526
-        },
-        {
-          "name": "shift",
-          "type": "FLOAT",
-          "link": null,
-          "widget": {
-            "name": "shift"
-          }
-        }
-      ],
-      "outputs": [
-        {
-          "name": "MODEL",
-          "type": "MODEL",
-          "links": [
-            542
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "ModelSamplingAuraFlow",
-        "nd_ui_src": {
-          "uid": "src_edit_shift",
-          "tag": "edit-shift"
-        }
-      },
-      "widgets_values": [
-        3
-      ],
-      "color": "#232",
-      "bgcolor": "#353"
-    },
-    {
-      "id": 463,
-      "type": "CLIPTextEncode",
-      "title": "✍️ Инструкция редактирования",
-      "pos": [
-        416.0,
-        2734.0
-      ],
-      "size": [
-        340,
-        200
-      ],
-      "flags": {
-        "pinned": true
-      },
-      "order": 463,
-      "mode": 0,
-      "inputs": [
-        {
-          "name": "text",
-          "type": "STRING",
-          "link": 812,
-          "widget": {
-            "name": "text"
-          }
-        },
-        {
-          "name": "clip",
-          "type": "CLIP",
-          "link": 528
-        }
-      ],
-      "outputs": [
-        {
-          "name": "CONDITIONING",
-          "type": "CONDITIONING",
-          "links": [
-            502
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "CLIPTextEncode",
-        "nd_ui_src": {
-          "uid": "src_edit_prompt",
-          "tag": "edit-prompt"
-        }
-      },
-      "widgets_values": [
-        "Change the clothing in picture 1 to a simple blue cotton shirt. Keep the person, pose, camera and room unchanged. Return one photograph."
-      ],
-      "color": "#507548",
-      "bgcolor": "#709762"
-    },
-    {
       "id": 464,
       "type": "Seed (rgthree)",
       "pos": [
@@ -54848,7 +51579,6 @@
           "name": "image",
           "type": "IMAGE",
           "links": [
-            497,
             570
           ]
         },
@@ -54999,7 +51729,6 @@
           "name": "image",
           "type": "IMAGE",
           "links": [
-            500,
             821
           ]
         },
@@ -55045,58 +51774,9 @@
       "bgcolor": "#353"
     },
     {
-      "id": 474,
-      "type": "PrimitiveBoolean",
-      "title": "🔁 Повторная подача референсов",
-      "pos": [
-        44,
-        3818.0
-      ],
-      "size": [
-        340,
-        90
-      ],
-      "flags": {
-        "pinned": true
-      },
-      "order": 474,
-      "mode": 0,
-      "inputs": [
-        {
-          "name": "value",
-          "type": "BOOLEAN",
-          "link": null,
-          "widget": {
-            "name": "value"
-          }
-        }
-      ],
-      "outputs": [
-        {
-          "name": "BOOLEAN",
-          "type": "BOOLEAN",
-          "links": [
-            511
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "PrimitiveBoolean",
-        "nd_ui_src": {
-          "uid": "src_edit_double",
-          "tag": "edit-double"
-        }
-      },
-      "widgets_values": [
-        true
-      ],
-      "color": "#232",
-      "bgcolor": "#353"
-    },
-    {
       "id": 477,
       "type": "KSampler",
-      "title": "🎨 Qwen Edit 2511 · редактирование",
+      "title": "Настройки редактора",
       "pos": [
         416.0,
         2356.0
@@ -55114,12 +51794,12 @@
         {
           "name": "model",
           "type": "MODEL",
-          "link": 543
+          "link": null
         },
         {
           "name": "seed",
           "type": "INT",
-          "link": 545,
+          "link": null,
           "widget": {
             "name": "seed"
           }
@@ -55159,17 +51839,17 @@
         {
           "name": "positive",
           "type": "CONDITIONING",
-          "link": 547
+          "link": null
         },
         {
           "name": "negative",
           "type": "CONDITIONING",
-          "link": 549
+          "link": null
         },
         {
           "name": "latent_image",
           "type": "LATENT",
-          "link": 557
+          "link": null
         },
         {
           "name": "denoise",
@@ -55184,9 +51864,7 @@
         {
           "name": "LATENT",
           "type": "LATENT",
-          "links": [
-            520
-          ]
+          "links": []
         }
       ],
       "properties": {
@@ -55203,13 +51881,7 @@
           "saver": 481,
           "scale": 465,
           "refScale": 467,
-          "double": 474,
-          "shift": 462,
           "seed": 464,
-          "optionalRefs": [
-            471,
-            473
-          ],
           "nodes": [
             1,
             2,
@@ -55233,34 +51905,16 @@
             281,
             456,
             457,
-            458,
-            459,
-            460,
-            461,
-            462,
-            463,
             464,
             465,
-            466,
             467,
-            468,
-            469,
-            470,
-            471,
-            472,
-            473,
-            474,
-            475,
-            476,
             477,
-            478,
             479,
             480,
             481,
             509,
             510,
             511,
-            512,
             513,
             526,
             527,
@@ -55299,7 +51953,6 @@
             686,
             687,
             688,
-            689,
             690,
             691,
             692,
@@ -55333,7 +51986,6 @@
             720,
             721,
             722,
-            723,
             724,
             725,
             728,
@@ -55528,14 +52180,12 @@
           "save": false,
           "maskFile": 509,
           "maskBlur": 511,
-          "maskNoise": 512,
           "maskComposite": 513,
           "maskEnabled": false,
           "maskFor": "",
           "upscale": 549,
           "backend": "krea",
           "adapter": "general",
-          "qwenLora": 461,
           "kreaLora": 674,
           "kreaSampler": 685,
           "kreaShift": 679,
@@ -67305,7 +63955,6 @@
           "links": [
             1562,
             1580,
-            1606,
             1652
           ]
         },
@@ -67642,16 +64291,6 @@
               "encode": 1332,
               "cache": 1339,
               "negative": 1355
-            },
-            "qwen": {
-              "sampler": 1386,
-              "decode": 1377,
-              "lora": 1384,
-              "model": 458,
-              "clip": 459,
-              "vae": 460,
-              "shift": 1368,
-              "negative": 1385
             }
           },
           "gate": 1387,
@@ -67718,36 +64357,6 @@
             1354,
             1355,
             1356,
-            1357,
-            1358,
-            1359,
-            1360,
-            1361,
-            1362,
-            1363,
-            1364,
-            1365,
-            1366,
-            1367,
-            1368,
-            1369,
-            1370,
-            1371,
-            1372,
-            1373,
-            1374,
-            1375,
-            1376,
-            1377,
-            1378,
-            1379,
-            1380,
-            1381,
-            1382,
-            1383,
-            1384,
-            1385,
-            1386,
             1387,
             1388,
             1389,
@@ -67760,14 +64369,10 @@
             1396,
             1397,
             1398,
-            1399,
-            1400,
             1401,
             1402,
             1403,
             1404,
-            1405,
-            1406,
             1407,
             1408,
             1409,
@@ -67999,216 +64604,6 @@
         "fixed",
         20,
         4.0,
-        "euler",
-        "simple",
-        1.0,
-        5,
-        "Image First",
-        "LanPaint KSampler. https://github.com/scraed/LanPaint",
-        "🖼️ Image Inpainting",
-        "lanpaint_star_button"
-      ],
-      "color": "#322",
-      "bgcolor": "#533"
-    },
-    {
-      "id": 1384,
-      "type": "Power Lora Loader (rgthree)",
-      "title": "🧩 Дополнительные LoRA · необязательно",
-      "pos": [
-        2540,
-        4778.0
-      ],
-      "size": [
-        440,
-        340
-      ],
-      "flags": {
-        "pinned": true
-      },
-      "order": 1384,
-      "mode": 0,
-      "inputs": [
-        {
-          "name": "model",
-          "type": "MODEL",
-          "link": 1600
-        },
-        {
-          "name": "clip",
-          "type": "CLIP",
-          "link": 1601
-        }
-      ],
-      "outputs": [
-        {
-          "name": "MODEL",
-          "type": "MODEL",
-          "links": [
-            1613
-          ]
-        },
-        {
-          "name": "CLIP",
-          "type": "CLIP",
-          "links": [
-            1602
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "Power Lora Loader (rgthree)",
-        "nd_ui_constant_loras": 0,
-        "nd_ui_user_lora_count": 5,
-        "nd_ui_user_lora_ids": [
-          "user_1",
-          "user_2",
-          "user_3",
-          "user_4",
-          "user_5"
-        ]
-      },
-      "widgets_values": [
-        {},
-        {
-          "type": "PowerLoraLoaderHeaderWidget"
-        },
-        {
-          "on": false,
-          "lora": "None",
-          "strength": 1,
-          "strengthTwo": null
-        },
-        {
-          "on": false,
-          "lora": "None",
-          "strength": 1,
-          "strengthTwo": null
-        },
-        {
-          "on": false,
-          "lora": "None",
-          "strength": 1,
-          "strengthTwo": null
-        },
-        {
-          "on": false,
-          "lora": "None",
-          "strength": 1,
-          "strengthTwo": null
-        },
-        {
-          "on": false,
-          "lora": "None",
-          "strength": 1,
-          "strengthTwo": null
-        },
-        {},
-        ""
-      ],
-      "color": "#323",
-      "bgcolor": "#535"
-    },
-    {
-      "id": 1385,
-      "type": "PrimitiveStringMultiline",
-      "title": "⛔ Негативный промт",
-      "pos": [
-        2540,
-        5548.0
-      ],
-      "size": [
-        610,
-        150
-      ],
-      "flags": {
-        "pinned": true
-      },
-      "order": 1385,
-      "mode": 0,
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "STRING",
-          "type": "STRING",
-          "links": [
-            1612
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "PrimitiveStringMultiline"
-      },
-      "widgets_values": [
-        "visible border, inset image, duplicate scene, warped geometry, stretched pixels, blurry seam"
-      ],
-      "color": "#322",
-      "bgcolor": "#533"
-    },
-    {
-      "id": 1386,
-      "type": "LanPaint_KSampler",
-      "title": "🔴 LanPaint · Qwen 2511",
-      "pos": [
-        2540,
-        5148.0
-      ],
-      "size": [
-        440,
-        380
-      ],
-      "flags": {
-        "pinned": true
-      },
-      "order": 1386,
-      "mode": 0,
-      "inputs": [
-        {
-          "name": "model",
-          "type": "MODEL",
-          "link": 1616
-        },
-        {
-          "name": "positive",
-          "type": "CONDITIONING",
-          "link": 1617
-        },
-        {
-          "name": "negative",
-          "type": "CONDITIONING",
-          "link": 1618
-        },
-        {
-          "name": "seed",
-          "type": "INT",
-          "link": 1645,
-          "widget": {
-            "name": "seed"
-          }
-        },
-        {
-          "name": "latent_image",
-          "type": "LATENT",
-          "link": 1624
-        }
-      ],
-      "outputs": [
-        {
-          "name": "LATENT",
-          "type": "LATENT",
-          "links": [
-            1625
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "LanPaint_KSampler"
-      },
-      "widgets_values": [
-        42,
-        "fixed",
-        20,
-        2.5,
         "euler",
         "simple",
         1.0,
@@ -82708,172 +79103,12 @@
       "IMAGE"
     ],
     [
-      492,
-      458,
-      0,
-      461,
-      0,
-      "MODEL"
-    ],
-    [
-      493,
-      459,
-      0,
-      461,
-      1,
-      "CLIP"
-    ],
-    [
-      497,
-      465,
-      0,
-      466,
-      0,
-      "IMAGE"
-    ],
-    [
-      500,
-      467,
-      0,
-      468,
-      0,
-      "IMAGE"
-    ],
-    [
-      502,
-      463,
-      0,
-      469,
-      0,
-      "CONDITIONING"
-    ],
-    [
-      503,
-      469,
-      0,
-      470,
-      0,
-      "CONDITIONING"
-    ],
-    [
-      505,
-      470,
-      0,
-      471,
-      0,
-      "CONDITIONING"
-    ],
-    [
-      507,
-      471,
-      0,
-      472,
-      0,
-      "CONDITIONING"
-    ],
-    [
-      509,
-      472,
-      0,
-      473,
-      0,
-      "CONDITIONING"
-    ],
-    [
-      511,
-      474,
-      0,
-      475,
-      0,
-      "BOOLEAN"
-    ],
-    [
-      512,
-      471,
-      0,
-      475,
-      1,
-      "CONDITIONING"
-    ],
-    [
-      513,
-      473,
-      0,
-      475,
-      2,
-      "CONDITIONING"
-    ],
-    [
-      514,
-      471,
-      0,
-      476,
-      0,
-      "CONDITIONING"
-    ],
-    [
-      520,
-      477,
-      0,
-      478,
-      0,
-      "LATENT"
-    ],
-    [
-      525,
-      461,
-      0,
-      482,
-      0,
-      "MODEL"
-    ],
-    [
-      526,
-      483,
-      0,
-      462,
-      0,
-      "MODEL"
-    ],
-    [
-      527,
-      461,
-      1,
-      484,
-      0,
-      "CLIP"
-    ],
-    [
-      528,
-      485,
-      0,
-      463,
-      1,
-      "CLIP"
-    ],
-    [
       529,
       456,
       0,
       486,
       0,
       "IMAGE"
-    ],
-    [
-      531,
-      460,
-      0,
-      488,
-      0,
-      "VAE"
-    ],
-    [
-      532,
-      489,
-      0,
-      466,
-      1,
-      "VAE"
     ],
     [
       533,
@@ -82892,132 +79127,12 @@
       "IMAGE"
     ],
     [
-      535,
-      492,
-      0,
-      468,
-      1,
-      "VAE"
-    ],
-    [
-      536,
-      466,
-      0,
-      493,
-      0,
-      "LATENT"
-    ],
-    [
-      537,
-      494,
-      0,
-      470,
-      1,
-      "LATENT"
-    ],
-    [
-      538,
-      468,
-      0,
-      495,
-      0,
-      "LATENT"
-    ],
-    [
-      539,
-      496,
-      0,
-      471,
-      1,
-      "LATENT"
-    ],
-    [
-      540,
-      497,
-      0,
-      472,
-      1,
-      "LATENT"
-    ],
-    [
-      541,
-      498,
-      0,
-      473,
-      1,
-      "LATENT"
-    ],
-    [
-      542,
-      462,
-      0,
-      499,
-      0,
-      "MODEL"
-    ],
-    [
-      543,
-      500,
-      0,
-      477,
-      0,
-      "MODEL"
-    ],
-    [
       544,
       464,
       0,
       501,
       0,
       "SEED"
-    ],
-    [
-      545,
-      502,
-      0,
-      477,
-      1,
-      "INT"
-    ],
-    [
-      546,
-      475,
-      0,
-      503,
-      0,
-      "CONDITIONING"
-    ],
-    [
-      547,
-      504,
-      0,
-      477,
-      6,
-      "CONDITIONING"
-    ],
-    [
-      548,
-      476,
-      0,
-      505,
-      0,
-      "CONDITIONING"
-    ],
-    [
-      549,
-      506,
-      0,
-      477,
-      7,
-      "CONDITIONING"
-    ],
-    [
-      550,
-      507,
-      0,
-      478,
-      1,
-      "VAE"
     ],
     [
       551,
@@ -83034,14 +79149,6 @@
       510,
       0,
       "IMAGE"
-    ],
-    [
-      557,
-      512,
-      0,
-      477,
-      8,
-      "LATENT"
     ],
     [
       563,
@@ -83068,27 +79175,11 @@
       "MASK"
     ],
     [
-      567,
-      518,
-      0,
-      512,
-      0,
-      "LATENT"
-    ],
-    [
       568,
       511,
       0,
       519,
       0,
-      "MASK"
-    ],
-    [
-      569,
-      520,
-      0,
-      512,
-      1,
       "MASK"
     ],
     [
@@ -83104,14 +79195,6 @@
       522,
       0,
       513,
-      0,
-      "IMAGE"
-    ],
-    [
-      572,
-      478,
-      0,
-      523,
       0,
       "IMAGE"
     ],
@@ -84208,14 +80291,6 @@
       673,
       0,
       688,
-      0,
-      "STRING"
-    ],
-    [
-      812,
-      689,
-      0,
-      463,
       0,
       "STRING"
     ],
@@ -87916,230 +83991,6 @@
       "MASK"
     ],
     [
-      1600,
-      458,
-      0,
-      1384,
-      0,
-      "MODEL"
-    ],
-    [
-      1601,
-      459,
-      0,
-      1384,
-      1,
-      "CLIP"
-    ],
-    [
-      1602,
-      1384,
-      1,
-      1359,
-      0,
-      "CLIP"
-    ],
-    [
-      1603,
-      1360,
-      0,
-      1357,
-      0,
-      "CLIP"
-    ],
-    [
-      1604,
-      460,
-      0,
-      1361,
-      0,
-      "VAE"
-    ],
-    [
-      1605,
-      1362,
-      0,
-      1357,
-      1,
-      "VAE"
-    ],
-    [
-      1606,
-      1329,
-      0,
-      1363,
-      0,
-      "IMAGE"
-    ],
-    [
-      1607,
-      1364,
-      0,
-      1357,
-      2,
-      "IMAGE"
-    ],
-    [
-      1609,
-      1365,
-      0,
-      1358,
-      0,
-      "CLIP"
-    ],
-    [
-      1610,
-      1366,
-      0,
-      1358,
-      1,
-      "VAE"
-    ],
-    [
-      1611,
-      1367,
-      0,
-      1358,
-      2,
-      "IMAGE"
-    ],
-    [
-      1612,
-      1385,
-      0,
-      1358,
-      3,
-      "STRING"
-    ],
-    [
-      1613,
-      1384,
-      0,
-      1368,
-      0,
-      "MODEL"
-    ],
-    [
-      1614,
-      1368,
-      0,
-      1369,
-      0,
-      "MODEL"
-    ],
-    [
-      1615,
-      1369,
-      0,
-      1370,
-      0,
-      "MODEL"
-    ],
-    [
-      1616,
-      1371,
-      0,
-      1386,
-      0,
-      "MODEL"
-    ],
-    [
-      1617,
-      1357,
-      0,
-      1386,
-      1,
-      "CONDITIONING"
-    ],
-    [
-      1618,
-      1358,
-      0,
-      1386,
-      2,
-      "CONDITIONING"
-    ],
-    [
-      1620,
-      1373,
-      0,
-      1372,
-      0,
-      "IMAGE"
-    ],
-    [
-      1621,
-      1374,
-      0,
-      1372,
-      1,
-      "VAE"
-    ],
-    [
-      1622,
-      1307,
-      0,
-      1375,
-      0,
-      "MASK"
-    ],
-    [
-      1623,
-      1376,
-      0,
-      1372,
-      2,
-      "MASK"
-    ],
-    [
-      1624,
-      1372,
-      0,
-      1386,
-      4,
-      "LATENT"
-    ],
-    [
-      1625,
-      1386,
-      0,
-      1378,
-      0,
-      "LATENT"
-    ],
-    [
-      1626,
-      1379,
-      0,
-      1377,
-      0,
-      "LATENT"
-    ],
-    [
-      1627,
-      1380,
-      0,
-      1377,
-      1,
-      "VAE"
-    ],
-    [
-      1628,
-      1381,
-      0,
-      1377,
-      2,
-      "IMAGE"
-    ],
-    [
-      1629,
-      1382,
-      0,
-      1377,
-      3,
-      "MASK"
-    ],
-    [
       1634,
       1387,
       0,
@@ -88204,22 +84055,6 @@
       "INT"
     ],
     [
-      1644,
-      1399,
-      0,
-      1357,
-      3,
-      "STRING"
-    ],
-    [
-      1645,
-      1400,
-      0,
-      1386,
-      3,
-      "INT"
-    ],
-    [
       1646,
       1321,
       0,
@@ -88249,22 +84084,6 @@
       0,
       1387,
       2,
-      "IMAGE"
-    ],
-    [
-      1650,
-      1377,
-      0,
-      1405,
-      0,
-      "IMAGE"
-    ],
-    [
-      1651,
-      1406,
-      0,
-      1387,
-      3,
       "IMAGE"
     ],
     [
@@ -90423,18 +86242,6 @@
       "flags": {}
     },
     {
-      "title": "✏️ Редактирование · Qwen Edit 2511",
-      "bounding": [
-        20,
-        1954.0,
-        1172.0,
-        2176.0
-      ],
-      "color": "#3d726c",
-      "font_size": 24,
-      "flags": {}
-    },
-    {
       "title": "Редактор · апскейл · 📐 Размер и режим",
       "bounding": [
         5470,
@@ -90762,18 +86569,6 @@
       "title": "🔴 Дорисовка · Qwen 2.1 · LanPaint",
       "bounding": [
         1770,
-        4718.0,
-        650,
-        1005.0
-      ],
-      "color": "#31564f",
-      "font_size": 24,
-      "flags": {}
-    },
-    {
-      "title": "🔴 Дорисовка · Qwen 2511 · LanPaint",
-      "bounding": [
-        2520,
         4718.0,
         650,
         1005.0
@@ -91576,42 +87371,6 @@
           "title": "📎 Дополнительный референс · можно оставить пустым"
         },
         {
-          "uid": "src_edit_model",
-          "tag": "edit-model",
-          "class": "UNETLoader",
-          "title": "⚙️ Qwen Edit 2511"
-        },
-        {
-          "uid": "src_edit_clip",
-          "tag": "edit-clip",
-          "class": "CLIPLoader",
-          "title": "⚙️ Энкодер Qwen"
-        },
-        {
-          "uid": "src_edit_vae",
-          "tag": "edit-vae",
-          "class": "VAELoader",
-          "title": "⚙️ VAE Qwen"
-        },
-        {
-          "uid": "src_edit_lora",
-          "tag": "edit-lora",
-          "class": "Power Lora Loader (rgthree)",
-          "title": "🧩 LoRA редактора · необязательно"
-        },
-        {
-          "uid": "src_edit_shift",
-          "tag": "edit-shift",
-          "class": "ModelSamplingAuraFlow",
-          "title": "⚙️ Qwen · Shift"
-        },
-        {
-          "uid": "src_edit_prompt",
-          "tag": "edit-prompt",
-          "class": "CLIPTextEncode",
-          "title": "✍️ Инструкция редактирования"
-        },
-        {
           "uid": "src_edit_seed",
           "tag": "edit-seed",
           "class": "Seed (rgthree)",
@@ -91630,16 +87389,10 @@
           "title": "📐 Референс"
         },
         {
-          "uid": "src_edit_double",
-          "tag": "edit-double",
-          "class": "PrimitiveBoolean",
-          "title": "🔁 Повторная подача референсов"
-        },
-        {
           "uid": "src_edit_controller",
           "tag": "edit-controller",
           "class": "KSampler",
-          "title": "🎨 Qwen Edit 2511 · редактирование"
+          "title": "Настройки редактора"
         },
         {
           "uid": "src_edit_before",
@@ -92409,7 +88162,7 @@
           "locked": true,
           "slots": {},
           "props": {
-            "text": "🧩 Универсальный воркфлоу · v2.1.0",
+            "text": "🧩 Универсальный воркфлоу · v2.1.1",
             "size": "M",
             "align": "left"
           },
@@ -93802,21 +89555,6 @@
               "kind": "widget",
               "name": "model"
             },
-            "edit_model": {
-              "src": "src_edit_model",
-              "kind": "widget",
-              "name": "unet_name"
-            },
-            "edit_clip": {
-              "src": "src_edit_clip",
-              "kind": "widget",
-              "name": "clip_name"
-            },
-            "edit_vae": {
-              "src": "src_edit_vae",
-              "kind": "widget",
-              "name": "vae_name"
-            },
             "edit_krea_general": {
               "src": "src_edit_controller",
               "kind": "widget",
@@ -94748,7 +90486,7 @@
           "locked": true,
           "slots": {},
           "props": {
-            "text": "🧩 Универсальный воркфлоу · v2.1.0",
+            "text": "🧩 Универсальный воркфлоу · v2.1.1",
             "size": "M",
             "align": "left"
           },
@@ -95005,21 +90743,6 @@
               "src": "src_background_controller",
               "kind": "widget",
               "name": "model"
-            },
-            "edit_model": {
-              "src": "src_edit_model",
-              "kind": "widget",
-              "name": "unet_name"
-            },
-            "edit_clip": {
-              "src": "src_edit_clip",
-              "kind": "widget",
-              "name": "clip_name"
-            },
-            "edit_vae": {
-              "src": "src_edit_vae",
-              "kind": "widget",
-              "name": "vae_name"
             },
             "edit_krea_general": {
               "src": "src_edit_controller",
@@ -95652,7 +91375,7 @@
           "locked": true,
           "slots": {},
           "props": {
-            "text": "🧩 Универсальный воркфлоу · v2.1.0",
+            "text": "🧩 Универсальный воркфлоу · v2.1.1",
             "size": "M",
             "align": "left"
           },
@@ -95909,21 +91632,6 @@
               "src": "src_background_controller",
               "kind": "widget",
               "name": "model"
-            },
-            "edit_model": {
-              "src": "src_edit_model",
-              "kind": "widget",
-              "name": "unet_name"
-            },
-            "edit_clip": {
-              "src": "src_edit_clip",
-              "kind": "widget",
-              "name": "clip_name"
-            },
-            "edit_vae": {
-              "src": "src_edit_vae",
-              "kind": "widget",
-              "name": "vae_name"
             },
             "edit_krea_general": {
               "src": "src_edit_controller",
@@ -97026,7 +92734,7 @@
           "locked": true,
           "slots": {},
           "props": {
-            "text": "🧩 Универсальный воркфлоу · v2.1.0",
+            "text": "🧩 Универсальный воркфлоу · v2.1.1",
             "size": "M",
             "align": "left"
           },
@@ -97283,21 +92991,6 @@
               "src": "src_background_controller",
               "kind": "widget",
               "name": "model"
-            },
-            "edit_model": {
-              "src": "src_edit_model",
-              "kind": "widget",
-              "name": "unet_name"
-            },
-            "edit_clip": {
-              "src": "src_edit_clip",
-              "kind": "widget",
-              "name": "clip_name"
-            },
-            "edit_vae": {
-              "src": "src_edit_vae",
-              "kind": "widget",
-              "name": "vae_name"
             },
             "edit_krea_general": {
               "src": "src_edit_controller",
@@ -98383,7 +94076,7 @@
           "locked": true,
           "slots": {},
           "props": {
-            "text": "↔️ Дорисовка за границами кадра · v2.1.0",
+            "text": "↔️ Дорисовка за границами кадра · v2.1.1",
             "size": "M",
             "align": "left"
           },
@@ -98640,21 +94333,6 @@
               "src": "src_background_controller",
               "kind": "widget",
               "name": "model"
-            },
-            "edit_model": {
-              "src": "src_edit_model",
-              "kind": "widget",
-              "name": "unet_name"
-            },
-            "edit_clip": {
-              "src": "src_edit_clip",
-              "kind": "widget",
-              "name": "clip_name"
-            },
-            "edit_vae": {
-              "src": "src_edit_vae",
-              "kind": "widget",
-              "name": "vae_name"
             },
             "edit_krea_general": {
               "src": "src_edit_controller",
@@ -98929,21 +94607,6 @@
               "src": "src_settings_k_turbo",
               "kind": "widget",
               "name": "power_lora_1.lora"
-            },
-            "status_edit_model": {
-              "src": "src_edit_model",
-              "kind": "widget",
-              "name": "unet_name"
-            },
-            "status_edit_clip": {
-              "src": "src_edit_clip",
-              "kind": "widget",
-              "name": "clip_name"
-            },
-            "status_edit_vae": {
-              "src": "src_edit_vae",
-              "kind": "widget",
-              "name": "vae_name"
             },
             "status_edit_q21_model": {
               "src": "src_edit_q21_model",
@@ -100329,7 +95992,7 @@
           "locked": true,
           "slots": {},
           "props": {
-            "text": "🧩 Универсальный воркфлоу · v2.1.0",
+            "text": "🧩 Универсальный воркфлоу · v2.1.1",
             "size": "M",
             "align": "left"
           },
@@ -100586,21 +96249,6 @@
               "src": "src_background_controller",
               "kind": "widget",
               "name": "model"
-            },
-            "edit_model": {
-              "src": "src_edit_model",
-              "kind": "widget",
-              "name": "unet_name"
-            },
-            "edit_clip": {
-              "src": "src_edit_clip",
-              "kind": "widget",
-              "name": "clip_name"
-            },
-            "edit_vae": {
-              "src": "src_edit_vae",
-              "kind": "widget",
-              "name": "vae_name"
             },
             "edit_krea_general": {
               "src": "src_edit_controller",
@@ -100986,7 +96634,7 @@
           "locked": true,
           "slots": {},
           "props": {
-            "text": "🧩 Универсальный воркфлоу · v2.1.0",
+            "text": "🧩 Универсальный воркфлоу · v2.1.1",
             "size": "M",
             "align": "left"
           },
@@ -101243,21 +96891,6 @@
               "src": "src_background_controller",
               "kind": "widget",
               "name": "model"
-            },
-            "edit_model": {
-              "src": "src_edit_model",
-              "kind": "widget",
-              "name": "unet_name"
-            },
-            "edit_clip": {
-              "src": "src_edit_clip",
-              "kind": "widget",
-              "name": "clip_name"
-            },
-            "edit_vae": {
-              "src": "src_edit_vae",
-              "kind": "widget",
-              "name": "vae_name"
             },
             "edit_krea_general": {
               "src": "src_edit_controller",
@@ -101575,7 +97208,7 @@
           "locked": true,
           "slots": {},
           "props": {
-            "text": "🎬 Видео · MiniMax H3 · v2.1.0",
+            "text": "🎬 Видео · MiniMax H3 · v2.1.1",
             "size": "M",
             "align": "left"
           },
@@ -101832,21 +97465,6 @@
               "src": "src_background_controller",
               "kind": "widget",
               "name": "model"
-            },
-            "edit_model": {
-              "src": "src_edit_model",
-              "kind": "widget",
-              "name": "unet_name"
-            },
-            "edit_clip": {
-              "src": "src_edit_clip",
-              "kind": "widget",
-              "name": "clip_name"
-            },
-            "edit_vae": {
-              "src": "src_edit_vae",
-              "kind": "widget",
-              "name": "vae_name"
             },
             "edit_krea_general": {
               "src": "src_edit_controller",
@@ -102589,7 +98207,7 @@
           "locked": true,
           "slots": {},
           "props": {
-            "text": "🎬 Звук · Higgs v3 · v2.1.0",
+            "text": "🎬 Звук · Higgs v3 · v2.1.1",
             "size": "M",
             "align": "left"
           },
@@ -102846,21 +98464,6 @@
               "src": "src_background_controller",
               "kind": "widget",
               "name": "model"
-            },
-            "edit_model": {
-              "src": "src_edit_model",
-              "kind": "widget",
-              "name": "unet_name"
-            },
-            "edit_clip": {
-              "src": "src_edit_clip",
-              "kind": "widget",
-              "name": "clip_name"
-            },
-            "edit_vae": {
-              "src": "src_edit_vae",
-              "kind": "widget",
-              "name": "vae_name"
             },
             "edit_krea_general": {
               "src": "src_edit_controller",

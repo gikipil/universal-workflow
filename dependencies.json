@@ -1,5 +1,5 @@
 {
-  "version": "2.1.0",
+  "version": "2.1.1",
   "comfyui_repository": "https://github.com/Comfy-Org/ComfyUI",
   "core_node_types": [
     "BasicScheduler",
@@ -42,7 +42,6 @@
     "PrimitiveInt",
     "PrimitiveStringMultiline",
     "QwenImage21Cache",
-    "ReferenceLatent",
     "SAM3_Detect",
     "SaveAudioAdvanced",
     "SaveAudioMP3",
@@ -51,7 +50,6 @@
     "SplitImageWithAlpha",
     "TextEncodeAceStepAudio1.5",
     "TextEncodeQwenImage21",
-    "TextEncodeQwenImageEditPlus",
     "ThresholdMask",
     "UNETLoader",
     "UpscaleModelLoader",

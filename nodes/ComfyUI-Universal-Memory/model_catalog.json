@@ -1,5 +1,5 @@
 {
-  "version": "2.1.0",
+  "version": "2.1.1",
   "path_base": "ComfyUI/",
   "groups": [
     {
@@ -45,7 +45,7 @@
           "note_en": ""
         },
         {
-          "label": "VAE Krea / Qwen Edit 2511",
+          "label": "VAE Krea",
           "folder": "models/vae/Krea2/",
           "note": "",
           "slots": [
@@ -60,7 +60,7 @@
               "path": "models/vae/Krea2/qwen_image_vae.safetensors"
             }
           ],
-          "label_en": "VAE Krea / Qwen Edit 2511",
+          "label_en": "VAE Krea",
           "note_en": ""
         },
         {
@@ -244,63 +244,6 @@
       "id": "editing",
       "label": "✏️ Редактирование и дорисовка",
       "models": [
-        {
-          "label": "Qwen Edit 2511 · FP8 Mixed",
-          "folder": "models/diffusion_models/Qwen/",
-          "note": "",
-          "slots": [
-            "edit_model"
-          ],
-          "optional": false,
-          "source": "https://huggingface.co/Comfy-Org/Qwen-Image-Edit",
-          "files": [
-            {
-              "name": "qwen_image_edit_2511_fp8mixed.safetensors",
-              "url": "https://huggingface.co/Comfy-Org/Qwen-Image-Edit/resolve/main/split_files/diffusion_models/qwen_image_edit_2511_fp8mixed.safetensors?download=true",
-              "path": "models/diffusion_models/Qwen/qwen_image_edit_2511_fp8mixed.safetensors"
-            }
-          ],
-          "label_en": "Qwen Edit 2511 · FP8 Mixed",
-          "note_en": ""
-        },
-        {
-          "label": "Текстовый энкодер Qwen Edit 2511",
-          "folder": "models/text_encoders/Qwen/",
-          "note": "",
-          "slots": [
-            "edit_clip"
-          ],
-          "optional": false,
-          "source": "https://huggingface.co/Comfy-Org/Qwen-Image_ComfyUI",
-          "files": [
-            {
-              "name": "qwen_2.5_vl_7b_fp8_scaled.safetensors",
-              "url": "https://huggingface.co/Comfy-Org/Qwen-Image_ComfyUI/resolve/main/split_files/text_encoders/qwen_2.5_vl_7b_fp8_scaled.safetensors?download=true",
-              "path": "models/text_encoders/Qwen/qwen_2.5_vl_7b_fp8_scaled.safetensors"
-            }
-          ],
-          "label_en": "Qwen Edit 2511 text encoder",
-          "note_en": ""
-        },
-        {
-          "label": "VAE Qwen Edit 2511",
-          "folder": "models/vae/Krea2/",
-          "note": "Можно выбрать уже скачанный VAE Krea — повторная загрузка не нужна.",
-          "slots": [
-            "edit_vae"
-          ],
-          "optional": false,
-          "source": "https://huggingface.co/Comfy-Org/Krea-2",
-          "files": [
-            {
-              "name": "qwen_image_vae.safetensors",
-              "url": "https://huggingface.co/Comfy-Org/Krea-2/resolve/main/vae/qwen_image_vae.safetensors?download=true",
-              "path": "models/vae/Krea2/qwen_image_vae.safetensors"
-            }
-          ],
-          "label_en": "VAE Qwen Edit 2511",
-          "note_en": "Select the existing Krea VAE; there is no need to download it again."
-        },
         {
           "label": "Qwen 2.1 · INT8",
           "folder": "models/diffusion_models/Qwen2.1/",

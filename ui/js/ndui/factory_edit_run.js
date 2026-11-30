@@ -42,7 +42,11 @@ export function editPrompt(data,targets,originalModes,s,withReference,withMask=f
   if(withMask){if(!output[s.kreaMaskNoise])throw Error('Не найдена маска Krea.');output[s.kreaSampler].inputs.latent_image=[String(s.kreaMaskNoise),0];}
  }
 
- if(s.maskNoise&&!withMask){bypass.set(String(s.maskNoise),output[s.maskNoise]?.inputs?.samples);bypass.set(String(s.maskComposite),output[s.maskComposite]?.inputs?.source);delete output[s.scale]?.inputs?.mask;}
+ if(!withMask){
+  if(s.maskNoise)bypass.set(String(s.maskNoise),output[s.maskNoise]?.inputs?.samples);
+  if(s.maskComposite)bypass.set(String(s.maskComposite),output[s.maskComposite]?.inputs?.source);
+  delete output[s.scale]?.inputs?.mask;
+ }
  if(!mini&&!krea&&!q21&&!withReference)for(const id of s.optionalRefs){const input=output[id]?.inputs?.conditioning;if(!input)throw Error('Не найдена цепочка референсов Qwen.');bypass.set(String(id),input);}
  function redirect(v){const seen=new Set();while(Array.isArray(v)&&v.length===2&&bypass.has(String(v[0]))){if(seen.has(String(v[0])))throw Error('Зацикленная цепочка референсов.');seen.add(String(v[0]));v=bypass.get(String(v[0]));}return v;}
  for(const n of Object.values(output))for(const[k,v]of Object.entries(n.inputs||{}))n.inputs[k]=redirect(v);
