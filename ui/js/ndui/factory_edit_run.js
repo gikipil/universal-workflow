@@ -22,7 +22,15 @@ export function editPrompt(data,targets,originalModes,s,withReference,withMask=f
  if(cropActive){for(const id of[s.scale,q21?.scale].filter(Boolean))output[id].inputs.scale_to_longest_side=false;output[c.crop].inputs.mask_blend_pixels=Number(output[s.maskBlur]?.inputs?.blur_radius)||0;bypass.set(String(s.maskComposite),output[s.maskComposite]?.inputs?.source);if(q21)bypass.set(String(q21.maskComposite),output[q21.maskComposite]?.inputs?.source);output[s.before].inputs.images=[String(s.photo),0];}
 
  if(s.gate){const gate=output[s.gate];if(!gate)throw Error('Не найден переключатель редактора.');bypass.set(String(s.gate),gate.inputs[q21?'value2':krea?'value1':'value0']);}
- if(mini)prepareMiniMaxEdit(output,s,editWorkingDimensions(size,32));
+ if(mini){
+  prepareMiniMaxEdit(output,s,editWorkingDimensions(size,32));
+  const sol=output[s.minimax.sol];
+  if(sol?.class_type==='BlockSparseAttention'&&sol.inputs.selection==='sol-attn'){
+   const tau=sol.inputs['selection.tau']??sol.inputs.tau;
+   sol.inputs['selection.tau']=Number.isFinite(tau)?tau:1.3;
+   delete sol.inputs.tau;
+  }
+ }
  else if(size&&!cropActive){
   const multiple=q21?32:16,working=editWorkingDimensions(size,multiple),scale=output[q21?.scale||s.scale].inputs;
   sizing.fitInputs(scale,working,withMask);
