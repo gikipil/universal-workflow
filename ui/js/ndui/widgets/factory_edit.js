@@ -66,26 +66,46 @@ export const factoryedit_v070={type:'factoryedit_v070',label:'Редактиро
  const cropControl=toggle.mount({...ctx,body:cropBody,w:{...ctx.w,props:{label:''}},get:()=>read().cropEnabled,set:(_,v)=>{write('cropEnabled',v);show();},prop:k=>k==='text'?'✂️ Крупный план по маске':k==='description'?'':ctx.prop(k)});
  const backendNames={krea:'Krea Edit V2',qwen21:'Qwen 2.1',minimax:'MiniMax H3 Edit',qwen:'Qwen Edit 2511'};
  const sizePanel=el('div'),sizeMode=el('select','ndk-input'),sizeBody=el('div');
+ const miniSize=el('div'),miniSizeModes=el('div'),sizeButtons=new Map();
+ const sizeTitle=el('strong','',ctx.tr('Размер результата'));
  sizePanel.style.cssText='display:grid;gap:8px;width:100%';
+ miniSize.style.cssText='display:grid;gap:6px;min-width:0';
+ miniSizeModes.style.cssText='display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px';
+ sizeTitle.style.color='var(--ndk-ptitle,var(--ndk-text))';
+ miniSizeModes.setAttribute('role','group');
+ miniSizeModes.setAttribute('aria-label',ctx.tr('Размер результата'));
  sizeMode.style.cssText='min-height:36px;width:100%;padding:0 10px;color:var(--ndk-text);background:var(--ndk-field,#20252d);border:1px solid var(--ndk-border);border-radius:8px;color-scheme:dark';
  sizeMode.setAttribute('aria-label',ctx.tr('Размер результата'));
+ const selectSizeMode=mode=>{write('outputSize',{...read().outputSize,mode});show();};
  for(const [value,text] of [['reference','Размер из основного фото'],['manual','Ручной размер']]){
   const option=el('option','',ctx.tr(text));option.value=value;sizeMode.append(option);
+  const button=el('button','ndk-chip',ctx.tr(text));button.type='button';
+  button.style.cssText='min-width:0;min-height:40px;padding:4px 8px;white-space:normal;line-height:1.2';
+  button.addEventListener('click',()=>selectSizeMode(value));miniSizeModes.append(button);sizeButtons.set(value,button);
  }
- sizeMode.addEventListener('change',()=>{write('outputSize',{...read().outputSize,mode:sizeMode.value});show();});
+ miniSize.append(sizeTitle,miniSizeModes);
+ sizeMode.addEventListener('change',()=>selectSizeMode(sizeMode.value));
  const applySize=(width,height)=>{write('outputSize',{...read().outputSize,width,height});show();};
  const sizeControl=read().outputSize?factorysize_v0213.mount({...ctx,body:sizeBody,
   get:key=>read().outputSize[key],
   set:(key,value)=>{const next={...read().outputSize,[key]:value};applySize(next.width,next.height);},
   setSize:applySize,sizeOptions:{multiple:32,min:64,max:4096}}):null;
- if(sizeControl){sizePanel.append(sizeMode,sizeBody);root.insertBefore(sizePanel,error);}
+ if(sizeControl){sizePanel.append(miniSize,sizeMode,sizeBody);root.insertBefore(sizePanel,error);}
  const show=()=>{
   const v=read(),mini=v.backend==='minimax';
   cropBody.style.display=v.hasCrop&&!mini?'block':'none';
   if(!v.hasCrop&&ctx.prop('hint'))hint.textContent=ctx.prop('hint');
   if(v.hasCrop)hint.textContent=mini?ctx.tr('MiniMax H3 принимает основной кадр и до восьми дополнительных фото.'):v.cropEnabled?'Область с контекстом → возврат в исходный кадр. Нужна сохранённая маска.':'Дополнительный референс необязателен. Крупный план требует маску.';
   cropControl.update?.();
-  if(sizeControl){sizeMode.value=v.outputSize.mode;sizeBody.hidden=v.outputSize.mode!=='manual';sizeControl.update?.();}
+  if(sizeControl){
+   miniSize.style.display=mini?'grid':'none';sizeMode.style.display=mini?'none':'';
+   sizeMode.value=v.outputSize.mode;
+   for(const [mode,button] of sizeButtons){
+    const active=v.outputSize.mode===mode;
+    button.classList.toggle('on',active);button.setAttribute('aria-pressed',String(active));
+   }
+   sizeBody.hidden=v.outputSize.mode!=='manual';sizeControl.update?.();
+  }
   labelText.textContent=backendNames[v.backend];labelText.title=labelText.textContent;
   presence.update();gear.setAttribute('aria-label','Настройки '+labelText.textContent);
  };
