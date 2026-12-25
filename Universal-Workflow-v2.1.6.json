@@ -98526,7 +98526,7 @@
           "locked": true,
           "slots": {},
           "props": {
-            "text": "🧩 Универсальный воркфлоу · v2.1.5",
+            "text": "🧩 Универсальный воркфлоу · v2.1.6",
             "size": "M",
             "align": "left"
           },
@@ -100850,7 +100850,7 @@
           "locked": true,
           "slots": {},
           "props": {
-            "text": "🧩 Универсальный воркфлоу · v2.1.5",
+            "text": "🧩 Универсальный воркфлоу · v2.1.6",
             "size": "M",
             "align": "left"
           },
@@ -101739,7 +101739,7 @@
           "locked": true,
           "slots": {},
           "props": {
-            "text": "🧩 Универсальный воркфлоу · v2.1.5",
+            "text": "🧩 Универсальный воркфлоу · v2.1.6",
             "size": "M",
             "align": "left"
           },
@@ -102113,7 +102113,7 @@
             "accentA": "#36cfea",
             "accentB": "#59e68d",
             "visualProfile": "standard",
-            "canvasHeight": 1432,
+            "canvasHeight": 1244,
             "language": "en"
           },
           "look": {
@@ -102295,7 +102295,7 @@
           "x": 24,
           "y": 596,
           "w": 336,
-          "h": 284,
+          "h": 96,
           "z": 2,
           "parent": null,
           "hidden": false,
@@ -102382,7 +102382,9 @@
               "name": "vae_name"
             }
           },
-          "props": {},
+          "props": {
+            "flowBaseH": 96
+          },
           "look": {
             "style": null,
             "shape": null,
@@ -102410,7 +102412,7 @@
           "type": "spoiler",
           "page": "p_edit",
           "x": 24,
-          "y": 892,
+          "y": 704,
           "w": 336,
           "h": 48,
           "z": 2,
@@ -102492,7 +102494,7 @@
           "x": 384,
           "y": 152,
           "w": 792,
-          "h": 896,
+          "h": 708,
           "z": 0,
           "parent": null,
           "hidden": false,
@@ -102547,7 +102549,7 @@
           "x": 396,
           "y": 208,
           "w": 768,
-          "h": 828,
+          "h": 640,
           "z": 2,
           "parent": null,
           "hidden": false,
@@ -102597,7 +102599,7 @@
           "x": 396,
           "y": 208,
           "w": 768,
-          "h": 828,
+          "h": 640,
           "z": 2,
           "parent": null,
           "hidden": false,
@@ -102786,7 +102788,7 @@
           "type": "factoryeditpreset_v070",
           "page": "p_edit",
           "x": 24,
-          "y": 1076,
+          "y": 888,
           "w": 1152,
           "h": 52,
           "z": 2,
@@ -102846,7 +102848,7 @@
           "type": "prompt",
           "page": "p_edit",
           "x": 24,
-          "y": 1140,
+          "y": 952,
           "w": 1152,
           "h": 144,
           "z": 2,
@@ -102891,7 +102893,7 @@
           "type": "factoryeditrun_v070",
           "page": "p_edit",
           "x": 24,
-          "y": 1296,
+          "y": 1108,
           "w": 1152,
           "h": 56,
           "z": 2,
@@ -103027,7 +103029,7 @@
           "x": 396,
           "y": 208,
           "w": 768,
-          "h": 828,
+          "h": 640,
           "z": 2,
           "parent": null,
           "hidden": false,
@@ -103098,7 +103100,7 @@
           "locked": true,
           "slots": {},
           "props": {
-            "text": "🧩 Универсальный воркфлоу · v2.1.5",
+            "text": "🧩 Универсальный воркфлоу · v2.1.6",
             "size": "M",
             "align": "left"
           },
@@ -104369,7 +104371,7 @@
           "x": 396,
           "y": 208,
           "w": 768,
-          "h": 828,
+          "h": 640,
           "z": 2,
           "parent": null,
           "hidden": false,
@@ -104440,7 +104442,7 @@
           "locked": true,
           "slots": {},
           "props": {
-            "text": "↔️ Дорисовка за границами кадра · v2.1.5",
+            "text": "↔️ Дорисовка за границами кадра · v2.1.6",
             "size": "M",
             "align": "left"
           },
@@ -106356,7 +106358,7 @@
           "locked": true,
           "slots": {},
           "props": {
-            "text": "🧩 Универсальный воркфлоу · v2.1.5",
+            "text": "🧩 Универсальный воркфлоу · v2.1.6",
             "size": "M",
             "align": "left"
           },
@@ -106998,7 +107000,7 @@
           "locked": true,
           "slots": {},
           "props": {
-            "text": "🧩 Универсальный воркфлоу · v2.1.5",
+            "text": "🧩 Универсальный воркфлоу · v2.1.6",
             "size": "M",
             "align": "left"
           },
@@ -107572,7 +107574,7 @@
           "locked": true,
           "slots": {},
           "props": {
-            "text": "🎬 Видео · MiniMax H3 · v2.1.5",
+            "text": "🎬 Видео · MiniMax H3 · v2.1.6",
             "size": "M",
             "align": "left"
           },
@@ -108571,7 +108573,7 @@
           "locked": true,
           "slots": {},
           "props": {
-            "text": "🎬 Звук · Higgs v3 · v2.1.5",
+            "text": "🎬 Звук · Higgs v3 · v2.1.6",
             "size": "M",
             "align": "left"
           },
@@ -109666,7 +109668,7 @@
           "type": "spoiler",
           "page": "p_edit",
           "x": 24,
-          "y": 952,
+          "y": 764,
           "w": 336,
           "h": 48,
           "z": 1,
@@ -109713,7 +109715,7 @@
           "type": "spoiler",
           "page": "p_edit",
           "x": 24,
-          "y": 1016,
+          "y": 828,
           "w": 336,
           "h": 48,
           "z": 1,

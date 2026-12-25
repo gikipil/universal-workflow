@@ -6,6 +6,7 @@ import {openEditMask} from './factory_edit_mask.js';
 import {MINIMAX_EDIT_LIMITS} from '../factory_edit_minimax.js';
 import {factoryvidrefs_v0180} from './factory_video.js';
 import {factorysize_v0213} from './factory_size_v0213.js';
+import {fitFactoryContent} from './factory_content_height.js';
 import {el} from './util.js';
 import {factoryphoto_v060} from './factory_background.js';
 import {generate} from './run.js';
@@ -61,6 +62,9 @@ export const factoryeditpreset_v070={type:'factoryeditpreset_v070',label:'Гот
 export const factoryedit_v070={type:'factoryedit_v070',label:'Редактирование',group:'Inputs',noLabel:true,fill:true,live:true,slots:[{id:'config',accepts:['STRING'],required:true},{id:'sampler',accepts:['COMBO'],required:true},{id:'scheduler',accepts:['COMBO'],required:true},...modeFileSlots('edit')],size:{w:336,h:168,minW:270,minH:168},props:[],mount(ctx){
  const root=el('section'),row=el('div'),cropBody=el('div'),name=el('strong'),gear=el('button','ndk-chip'),hint=el('small','','Сохраняются пропорции основного кадра. Дополнительный референс можно оставить пустым.'),error=el('small');let dialog,instances=[],negativeBox=null;
  Object.assign(root.style,{width:'100%',height:'100%',boxSizing:'border-box',padding:'12px',display:'flex',flexDirection:'column',gap:'12px',border:'1px solid #3d726c',borderRadius:'12px',background:'linear-gradient(150deg,#192b2a,#191e28)'});Object.assign(row.style,{display:'flex',justifyContent:'space-between',alignItems:'center',gap:'12px'});name.style.color='#78e4cd';Object.assign(gear.style,{width:'40px',height:'40px',padding:'0',display:'grid',placeItems:'center',flex:'0 0 40px'});gear.type='button';gear.setAttribute('aria-label','Настройки редактирования');gear.append(gearIcon());hint.style.cssText='font-size:12px;line-height:18px;color:#a4bcb9';error.style.color='#ffa7b9';error.hidden=true;const previous=el('button','ndk-chip','‹'),next=el('button','ndk-chip','›');for(const b of [previous,next]){b.type='button';b.setAttribute('aria-label',b===previous?'Предыдущий способ редактирования':'Следующий способ редактирования');b.style.cssText='height:36px;width:32px;flex:0 0 32px;padding:0;font-size:24px';}name.style.cssText='flex:1;text-align:center;color:#78e4cd;font-size:14px';row.style.gap='8px';if(ctx.prop('fixedBackend'))previous.style.display=next.style.display='none';row.append(previous,name,next,gear);root.append(row,cropBody,hint,error);ctx.body.append(root);ctx.body.style.justifyContent='flex-start';if(ctx.body.parentElement)ctx.body.parentElement.style.padding='0';
+ const minHeight=Number(ctx.prop('flowBaseH'));
+ const contentHeight=minHeight>0?fitFactoryContent(ctx,root,{min:minHeight}):null;
+ if(contentHeight)root.style.height='auto';
  const labelText=modeLabel(name),presence=mountModePresence(ctx,name,'edit');
  const read=()=>JSON.parse(ctx.get('config')),write=(k,x)=>{try{const v=read();v[k]=x;ctx.set('config',JSON.stringify(v));if(JSON.stringify(read()[k])!==JSON.stringify(x))throw Error('Изменение не сохранилось. Проверь значение.');if(negativeBox)negativeBox.style.display=Number(read().cfg)>1?'grid':'none';error.hidden=true;}catch(e){error.hidden=false;error.textContent=e.message;}};
  const cropControl=toggle.mount({...ctx,body:cropBody,w:{...ctx.w,props:{label:''}},get:()=>read().cropEnabled,set:(_,v)=>{write('cropEnabled',v);show();},prop:k=>k==='text'?'✂️ Крупный план по маске':k==='description'?'':ctx.prop(k)});
@@ -108,6 +112,7 @@ export const factoryedit_v070={type:'factoryedit_v070',label:'Редактиро
   }
   labelText.textContent=backendNames[v.backend];labelText.title=labelText.textContent;
   presence.update();gear.setAttribute('aria-label','Настройки '+labelText.textContent);
+  contentHeight?.update();
  };
  for(const b of [previous,next])b.addEventListener('click',()=>{
   const v=read(),modes=v.hasMiniMax?['krea','qwen21','minimax']:['qwen','krea',...(v.hasQwen21?['qwen21']:[])];
@@ -126,5 +131,5 @@ export const factoryedit_v070={type:'factoryedit_v070',label:'Редактиро
    negativeBox=el('label');negativeBox.style.cssText='grid-column:1 / -1;display:grid;gap:6px';negativeBox.style.display=Number(read().cfg)>1?'grid':'none';const input=el('textarea','ndk-input');input.value=read().negative;input.setAttribute('aria-label','Негативный промт Qwen 2.1');input.style.cssText='min-height:96px;resize:vertical;background:#302126;color:#f2dce2;border:1px solid #8c5262;border-radius:9px;padding:10px;font:inherit;box-sizing:border-box;width:100%';input.addEventListener('keydown',e=>e.stopPropagation());input.addEventListener('change',()=>write('negative',input.value));negativeBox.append(el('small','','Негативный промт · CFG > 1'),input);dialog.body.append(negativeBox);
   }
   if(!mini&&!krea&&!q21&&!ctx.prop('fixedBackend')){const double=el('div');double.style.gridColumn='1 / -1';dialog.body.append(double);instances.push(toggle.mount({...ctx,body:double,get:()=>read().double,set:(_,v)=>write('double',v),prop:k=>k==='text'?'Double Ref · повторная подача референсов':k==='description'?'Double Ref · медленнее, эффект зависит от задачи':ctx.prop(k)}));}const note=el('small','',mini?ctx.tr('Указывай дополнительные фото как <Picture 2>, <Picture 3> и далее.'):ctx.prop('fixedBackend')?'Новые поля генерируются по маске одним проходом. Начни без дополнительных LoRA: 20 шагов, CFG 2.5, denoise 1. Размер исходной сцены не меняется.':q21?'Базовая Qwen 2.1: начальные 25 шагов; Turbo-модель — 8 шагов. Размеры округляются до 32. В промте можно ссылаться на <image1> и <image2>.':krea?'General — изменение кадра по инструкции; Identity — перенос внешности. Turbo: CFG 1, стартовые 8 шагов. Редактируй до финального апскейла.':'Редактируй до апскейла. 1920 — стартовый размер; на 4096 возможны искажения. Одежду сначала пробуй менять без LoRA.');note.style.cssText='grid-column:1 / -1;color:#a4adbf;line-height:1.5';dialog.body.append(note);
- });return{update:show,destroy(){sizeControl?.destroy?.();presence.destroy();dialog?.close();}};
+ });return{update:show,resize:()=>contentHeight?.update(),destroy(){contentHeight?.destroy();sizeControl?.destroy?.();presence.destroy();dialog?.close();}};
 }};
