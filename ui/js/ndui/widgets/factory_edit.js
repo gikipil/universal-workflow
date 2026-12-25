@@ -18,20 +18,28 @@ import {EDIT_PRESETS,editPresetText} from '../factory_edit_presets.js';
 import {KREA_REFERENCE_FIELDS} from '../factory_edit_params.js';
 export const factoryeditphoto_v070={...factoryphoto_v060,type:'factoryeditphoto_v070',slots:[...factoryphoto_v060.slots,{id:'config',accepts:['STRING'],required:false},{id:'media',accepts:['STRING'],required:false}],mount(ctx){
  const miniBody=el('div');let mini=null;miniBody.style.width='100%';
+ const frame=ctx.body.parentElement,label=frame?.querySelector('.ndk-label');
+ const frameStyles=['background','boxShadow','padding'];
+ const savedFrameStyles=frameStyles.map(key=>frame?.style[key]||'');
+ const savedLabelDisplay=label?.style.display||'';
+ function setMiniFrame(enabled){
+  if(frame)frameStyles.forEach((key,i)=>{frame.style[key]=enabled?(key==='padding'?'0':'none'):savedFrameStyles[i];});
+  if(label)label.style.display=enabled?'none':savedLabelDisplay;
+ }
  const wrap=el('div'),imageBody=el('div'),tools=el('div'),clear=el('button','ndk-chip','× Очистить');Object.assign(wrap.style,{display:'flex',flexDirection:'column',width:'100%',height:'100%',minHeight:'0',gap:'8px'});Object.assign(imageBody.style,{display:'flex',flexDirection:'column',flex:'1 1 auto',minHeight:'0'});Object.assign(tools.style,{display:'flex',justifyContent:'flex-end',flex:'0 0 32px'});clear.type='button';clear.setAttribute('aria-label','Очистить дополнительный референс');Object.assign(clear.style,{position:'static',height:'32px',padding:'0 12px',background:'#28333d',color:'#f2d9e4',border:'1px solid #7d596b',borderRadius:'8px',font:'inherit',fontSize:'12px',alignItems:'center',justifyContent:'center'});tools.append(clear);wrap.append(imageBody,tools);ctx.body.append(wrap,miniBody);const inst=factoryphoto_v060.mount({...ctx,body:imageBody,replacePhoto:true,overwriteImage:false});
  clear.addEventListener('click',e=>{e.stopPropagation();inst.cancelUpload();ctx.set('image',EMPTY_EDIT_IMAGE);show();});
  function show(){
   const useMini=ctx.info('config').bound&&JSON.parse(ctx.get('config')||'{}').backend==='minimax';
   wrap.style.display=useMini?'none':'flex';miniBody.style.display=useMini?'block':'none';
   if(useMini){
-   if(!mini)mini=factoryvidrefs_v0180.mount({...ctx,body:miniBody,referenceLimits:MINIMAX_EDIT_LIMITS});
+   if(!mini){setMiniFrame(true);mini=factoryvidrefs_v0180.mount({...ctx,body:miniBody,referenceLimits:MINIMAX_EDIT_LIMITS});}
    mini.update?.();
    return;
   }
-  if(mini){mini.destroy?.();mini=null;miniBody.replaceChildren();ctx.setContentHeight?.(216);}
+  if(mini){mini.destroy?.();mini=null;miniBody.replaceChildren();setMiniFrame(false);ctx.setContentHeight?.(216);}
   inst.update?.();const present=hasEditImage(ctx.get('image'));clear.hidden=!present;clear.style.display=present?'inline-flex':'none';tools.style.display=present?'flex':'none';
  }
- show();return{update:show,destroy(){mini?.destroy?.();inst.destroy?.();}};
+ show();return{update:show,destroy(){mini?.destroy?.();setMiniFrame(false);inst.destroy?.();}};
 }};
 export const factoryeditmain_v071={...factoryphoto_v060,type:'factoryeditmain_v071',slots:[...factoryphoto_v060.slots,...modeFileSlots('automask'),{id:'config',accepts:['STRING'],required:true}],mount(ctx){
  const wrap=el('div'),imageBody=el('div'),tools=el('div'),switchBody=el('div'),draw=el('button','ndk-chip');let dialog=null,lastPhoto=ctx.get('image');Object.assign(wrap.style,{display:'flex',flexDirection:'column',width:'100%',height:'100%',minHeight:'0',gap:'8px'});Object.assign(imageBody.style,{display:'flex',flexDirection:'column',flex:'1 1 auto',minHeight:'0'});Object.assign(tools.style,{display:'grid',gridTemplateColumns:'minmax(0,1fr) minmax(0,1fr)',gap:'8px',alignItems:'center',flex:'0 0 40px'});Object.assign(draw.style,{height:'40px',width:'100%',padding:'0 8px',color:'#eed1ff',background:'#302739',border:'1px solid #8e69a2',borderRadius:'9px',font:'inherit',fontSize:'13px'});draw.type='button';draw.setAttribute('aria-label','Нарисовать маску основного кадра');tools.append(switchBody,draw);wrap.append(imageBody,tools);ctx.body.append(wrap);
