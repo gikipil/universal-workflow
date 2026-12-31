@@ -1,6 +1,12 @@
 // SPDX-License-Identifier: AGPL-3.0-only
 // Universal Workflow interface translation, gikipil 2026.
 export default {
+  "Пресеты размера": "Preajustes de tamaño",
+  "Сохранить пресет размера": "Guardar preajuste de tamaño",
+  "Название пресета": "Nombre del preajuste",
+  "Пресет с таким названием будет обновлён.": "Se actualizará el preajuste con este nombre.",
+  "Не удалось сохранить пресет размера.": "No se pudo guardar el preajuste de tamaño.",
+  "Достигнут лимит пресетов размера.": "Se alcanzó el límite de preajustes de tamaño.",
   "Размер результата": "Tamaño de salida",
   "Размер из основного фото": "Usar el tamaño de la foto principal",
   "Ручной размер": "Tamaño personalizado",

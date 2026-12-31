@@ -1,6 +1,12 @@
 // SPDX-License-Identifier: AGPL-3.0-only
 // Universal Workflow English UI dictionary, gikipil 2026. Russian source keys.
 export default {
+  "Пресеты размера": "Size presets",
+  "Сохранить пресет размера": "Save size preset",
+  "Название пресета": "Preset name",
+  "Пресет с таким названием будет обновлён.": "The preset with this name will be updated.",
+  "Не удалось сохранить пресет размера.": "Could not save the size preset.",
+  "Достигнут лимит пресетов размера.": "The size preset limit has been reached.",
   "Размер результата": "Output size",
   "Размер из основного фото": "Match the main photo",
   "Ручной размер": "Custom size",
