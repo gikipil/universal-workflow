@@ -1,3 +1,4 @@
+import {checkModelPresence,lostModelBadge,modelPresenceVersion,paintModelBadge} from '../model_presence.js';
 // SPDX-License-Identifier: AGPL-3.0-only
 // Universal Workflow additions by gikipil, 2026-11-12.
 // Based on ND UI Builder by Ivan Ovchinnikov (Neural Dreamer).
@@ -63,7 +64,7 @@ export const factorysliders_v0216={type:'factorysliders_v0216',label:'Слайд
             form.append(fileLabel,clear,hintLabel,el('span','','Рекомендуемый диапазон'),bounds,el('div','acf-slider-caption','Границы ограничивают бегунок. Длина линии остаётся одинаковой. Текущее значение не меняется при настройке диапазона; вручную можно указать значение вне него.'));
             mini.body.append(form);validation.hidden=true;save.type='button';clear.type='button';mini.footer.append(validation,save);
             const pickerContext={...ctx,body:fileBody,w:{...ctx.w,slots:{value:ctx.w.slots.bank}},popupHost:()=>mini.root,
-                get:key=>key==='value'?draft.lora:ctx.get(key),set(key,value){if(key==='value')draft.lora=value;},info:()=>ctx.info('bank'),prop:key=>key==='folder'?'loras':key==='pickerStyle'?'slider':ctx.prop(key)};
+                get:key=>key==='value'?draft.lora:ctx.get(key),set(key,value){if(key==='value')draft.lora=value;},info:()=>ctx.info('bank'),prop:key=>key==='folder'?'loras':key==='checkModelFile'?true:key==='pickerStyle'?'slider':ctx.prop(key)};
             picker=modelpicker.mount(pickerContext);
             clear.addEventListener('click',()=>{draft.lora='None';picker.update?.();});
             save.addEventListener('click',()=>{
@@ -81,8 +82,17 @@ export const factorysliders_v0216={type:'factorysliders_v0216',label:'Слайд
             const commit=()=>{try{if(numeric.value.trim()==='')throw Error('Введи числовое значение.');editValue(item.id,number(numeric.value));clearError();}catch(err){showError(err);}update();};
             numeric.addEventListener('change',commit);numeric.addEventListener('keydown',event=>{event.stopPropagation();if(event.key==='Enter'){event.preventDefault();commit();numeric.blur();}});
             range.addEventListener('input',()=>{try{editValue(item.id,number(range.value));clearError();update();}catch(err){showError(err);}});
-            scale.append(low,high);wrap.append(range,scale);controls.append(numeric,wrap,gear);box.append(controls,hint);grid.append(box);
+            scale.append(low,high);wrap.append(range,scale);controls.append(numeric,wrap,gear);const missing=lostModelBadge(el);box.append(controls,hint,missing);grid.append(box);
+            let checkedModel='';
             return current=>{
+                const key=JSON.stringify([current.lora,modelPresenceVersion()]);
+                if(key!==checkedModel){
+                    checkedModel=key;
+                    paintModelBadge(missing,{missing:false});
+                    checkModelPresence('loras',current.lora,{},false,false).then(status=>{
+                        if(box.isConnected&&checkedModel===key)paintModelBadge(missing,status);
+                    });
+                }
                 if(document.activeElement!==numeric)numeric.value=format(current.value);range.min=String(current.min);range.max=String(current.max);range.step=String(Math.min(.01,(current.max-current.min)/100));
                 const clamped=Math.min(current.max,Math.max(current.min,current.value));if(document.activeElement!==range)range.value=String(clamped);
                 range.style.setProperty('--acf-slider-progress',`${(clamped-current.min)/(current.max-current.min)*100}%`);low.textContent=format(current.min);high.textContent=format(current.max);
