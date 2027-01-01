@@ -23,6 +23,7 @@ import { touchWorkflow } from "./sources.js";
 import { api } from "../../../scripts/api.js";
 import { events, startEvents } from "./events.js";
 import { installTips } from "./tip.js";
+import {rememberProfileWrite,rememberProfileAppearance,restorePersonalProfile,snapshotPersonalProfile} from "./factory_personal_profile.js";
 
 const CASCADE = ["style", "shape", "accent", "field", "text", "labelColor", "border", "shadow", "blur"]; // a panel hands these to the widgets lying in it
 
@@ -45,6 +46,7 @@ export class PageView {
         this.onTab = opts.onTab || null;          // (editor) the open tab of a Tab panel is part of the panel: it goes through the history
         this.page = opts.page || this.ui.view.page;
         this.scope = opts.scope || null;          // the editor shows the inside of one spoiler as a page of its own
+        if(this.mode==="run"&&!this.scope&&isUniversalInterface(this.ui))restorePersonalProfile(this.ui);
         this.scopeDims = null;                     // {w, h} of that page
         this.tabPick = new Map();               // Tab panels: the tab the viewer opened (id of the panel -> id of the tab)
         this.openState = opts.open || new OpenState(() => this.ui);
@@ -361,6 +363,7 @@ export class PageView {
     makeCtx(f) {
         const view = this;
         let writeTimer = 0;
+        const personalProfile=()=>view.mode==="run"&&!view.scope&&isUniversalInterface(view.ui);
         const slotDef = (id) => f.def.slots.find((s) => s.id === id);
         const state = (id) => {
             const st = resolveSlot(view.ui, f.w, id, slotDef(id));
@@ -377,6 +380,7 @@ export class PageView {
                 const st = state(id);
                 if (!st.bound) { f.local[id] = v; view.update(f); return; }
                 if (writeSlot(st, v)) {
+                    if(personalProfile())rememberProfileWrite(f.w,id,st,state(id));
                     clearTimeout(writeTimer);
                     writeTimer = setTimeout(touchWorkflow, 300);
                     view.onChange();
@@ -385,19 +389,21 @@ export class PageView {
             limits(id) { return effectiveLimits(state(id), f.w.props || {}); },
             language: isUniversalInterface(view.ui)?()=>interfaceLanguage(view.ui):undefined,
             appearanceControls: () => readAppearanceControls(view.ui),
-            setAppearanceControls(patch) {if(!applyAppearanceControls(view.ui,patch))return false;clearTimeout(writeTimer);writeTimer=setTimeout(touchWorkflow,300);view.refresh();view.resize();view.onChange();if(patch.language)loadLang(patch.language).then(()=>{if(view.alive)view.refresh();});return true;},
-            resetAppearanceControls() {if(!resetAppearanceControls(view.ui))return;clearTimeout(writeTimer);writeTimer=setTimeout(touchWorkflow,300);view.refresh();view.resize();view.onChange();},
+            savePersonalProfile: personalProfile()?()=>snapshotPersonalProfile(view.ui):undefined,
+            setAppearanceControls(patch) {if(!applyAppearanceControls(view.ui,patch))return false;if(personalProfile())rememberProfileAppearance(view.ui);clearTimeout(writeTimer);writeTimer=setTimeout(touchWorkflow,300);view.refresh();view.resize();view.onChange();if(patch.language)loadLang(patch.language).then(()=>{if(view.alive)view.refresh();});return true;},
+            resetAppearanceControls() {if(!resetAppearanceControls(view.ui))return;if(personalProfile())rememberProfileAppearance(view.ui);clearTimeout(writeTimer);writeTimer=setTimeout(touchWorkflow,300);view.refresh();view.resize();view.onChange();},
             colorProfile: isUniversalInterface(view.ui)?()=>activeAppearanceProfile(view.ui):undefined,
             appearance: () => appearanceProfile(view.ui),
             setAppearance(id) {
                 if (!applyAppearanceProfile(view.ui,id)) return;
+                if(personalProfile())rememberProfileAppearance(view.ui);
                 clearTimeout(writeTimer);writeTimer=setTimeout(touchWorkflow,300);
                 view.refresh();view.resize();view.onChange();
             },
             vars: () => f.vars,
             popupHost: () => view.popupHost(),
             setProp(id, v) { f.w.props = f.w.props || {}; f.w.props[id] = v; clearTimeout(writeTimer); writeTimer = setTimeout(touchWorkflow, 300); view.onChange(); },
-            setTaskProp(id,v) { for(const w of view.ui.widgets.filter(w=>w.type==='factorytaskbar_v0215')){w.props ||= {};w.props[id]=v;}clearTimeout(writeTimer);writeTimer=setTimeout(touchWorkflow,300);view.onChange(); },
+            setTaskProp(id,v) { for(const w of view.ui.widgets.filter(w=>w.type==='factorytaskbar_v0215')){w.props ||= {};w.props[id]=v;}if(id==="glow"&&personalProfile())rememberProfileAppearance(view.ui);clearTimeout(writeTimer);writeTimer=setTimeout(touchWorkflow,300);view.onChange(); },
             setContentHeight(height, count) {
                 const h=Math.max(44,Math.min(16000,Number(height)||44));
                 const parent=byId(view.ui,f.w.parent),changed=Math.abs(f.w.h-h)>.01;

@@ -89,6 +89,15 @@ export function openFactorySettings(ctx, onClose=()=>{}) {
     close.type='button';close.setAttribute('aria-label','Закрыть настройки');close.innerHTML='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>';close.append(el('span','','Закрыть'));header.append(titleBox,close);
     const tabs=el('div','acf-settings-tabs'), models=el('section','acf-settings-pane'), visual=el('section','acf-settings-pane');tabs.setAttribute('role','tablist');tabs.setAttribute('aria-label','Разделы настроек');
     const helpFooter=el('footer','acf-settings-footer'),help=el('button','acf-settings-help');help.type='button';help.setAttribute('aria-label','Help · Скачать модели');help.setAttribute('aria-haspopup','dialog');help.append(el('span','','ⓘ'),el('span','','Help'));helpFooter.append(help);let helpWindow=null;help.addEventListener('click',()=>{if(!helpWindow)helpWindow=openModelDownloads(ctx,()=>{helpWindow=null;});});
+    if(ctx.savePersonalProfile){
+        const saveProfile=el('button','acf-settings-help','Запомнить текущие настройки');
+        const status=el('small');status.setAttribute('role','status');saveProfile.type='button';
+        saveProfile.addEventListener('click',()=>{
+            try{ctx.savePersonalProfile();status.textContent=ctx.tr('Личный профиль сохранён в браузере.');}
+            catch{status.textContent=ctx.tr('Не удалось сохранить личный профиль в браузере.');}
+        });
+        helpFooter.append(saveProfile,status);
+    }
     const panes=[models,visual],tabButtons=[];let active=0,closed=false;
     const previous=document.activeElement,oldOverflow=document.body.style.overflow,instances=[],updaters=[],profileButtons=[],glowButtons=[];
     for (const [i,name] of ['Модели и LoRA','Внешний вид'].entries()) {
